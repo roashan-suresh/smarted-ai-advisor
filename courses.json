@@ -1,0 +1,1885 @@
+{
+  "delivery_options": [
+    {
+      "mode": "recorded",
+      "price_amount": 3500,
+      "currency": "INR",
+      "tax_text": "+ taxes",
+      "enrollment_days": [
+        5,
+        15,
+        25
+      ],
+      "includes_recorded_access": true
+    },
+    {
+      "mode": "live",
+      "price_amount": 5500,
+      "currency": "INR",
+      "tax_text": "+ taxes",
+      "enrollment_days": [
+        5
+      ],
+      "includes_recorded_access": true
+    }
+  ],
+  "courses": [
+    {
+      "status": "active",
+      "difficulty": "From scratch to advanced",
+      "prerequisites": [],
+      "target_students": "College students from any major",
+      "duration_months": 3,
+      "training_months": 2,
+      "internship_months": 1,
+      "language": "English",
+      "internship_included": true,
+      "certificate_included": true,
+      "lor_policy": "LOR is provided based on performance during the 3-month duration.",
+      "placement_assistance": true,
+      "placement_support_items": [
+        "Resume building session",
+        "Mock interview sessions"
+      ],
+      "course_url": null,
+      "slug": "full-stack-web-development",
+      "title": "Full Stack Web Development",
+      "category": "Software Development",
+      "short_description": "Elevate Your Career with SmartED Innovations Welcome to SmartED Innovations. We are your partner in career advancement. Discover our vision for accessible, high-quality education. Our Alumni Works at Comprehensive Full Stack Web Development Program Welcome to our intensive Web Development Bootcamp designed to take you from beginner to full-stack developer. Over the course of 8 milestones, you'll master the fundamental and advanced concepts of web development, building real-world projects along t",
+      "raw_brochure_text": "Elevate Your Career with SmartED Innovations Welcome to SmartED Innovations. We are your partner in career advancement. Discover our vision for accessible, high-quality education. Our Alumni Works at Comprehensive Full Stack Web Development Program Welcome to our intensive Web Development Bootcamp designed to take you from beginner to full-stack developer. Over the course of 8 milestones, you'll master the fundamental and advanced concepts of web development, building real-world projects along the way. This bootcamp combines theoretical knowledge with hands-on practice, ensuring you develop the practical skills employers are looking for. By the end, you'll have a portfolio of projects showcasing your abilities and the confidence to pursue a career in web development. About Full Stack Development Mentor- Anshika Gupta Our expert mentor brings over 5+ years of industry experience to guide students through the complexities of full stack development. With a background in both corporate and startup environments, they provide real-world insights alongside technical expertise. Technical Expertise MERN stack specialist Advanced JavaScript architecture Cloud deployment systems Database optimization Teaching Approach Problem-based learning Individual code reviews Industry-focused assignments Our mentor doesn't just teach code4they help students develop the problem-solving mindset and communication skills essential for successful development careers. Foundations: HTML and CSS HTML Structure & Elements (3 hours) Master the building blocks of the web with HTML fundamentals, including document structure, semantic elements, and form creation. You'll learn to craft accessible, well-structured pages that form the backbone of any website. CSS for Styling (3 hours) Transform plain HTML into visually appealing designs using CSS. Explore selectors, the box model, and positioning techniques. Develop responsive layouts with flexbox and media queries that look great on any device. Capstone Project Build and style a personal blog website with multiple pages, implementing responsive design principles and creative CSS animations to showcase your new skills. These foundational sessions provide the essential skills needed for web development. Through practical exercises and the capstone project, you'll gain confidence in creating structured, visually appealing websites from scratch. JavaScript Fundamentals JavaScript Syntax & Basics Learn the core language concepts: variables, data types, and control flow DOM Manipulation & Events Master dynamic webpage interactions through the Document Object Model Advanced JS & ES6+ Explore modern JavaScript with promises, async/await, and modules Our JavaScript modules span 9 intensive hours, taking you from basic syntax to advanced concepts. You'll build a dynamic To- Do List application, progressively enhancing it with modern JavaScript features like local storage for data persistence. By the end of these sessions, you'll be able to create interactive web applications, handle asynchronous operations, and implement modular code using modern JavaScript techniques4essential skills for any front-end developer. Version Control with Git Git Fundamentals Master essential version control concepts and understand how Git tracks changes to your codebase. Learn about repositories, commits, and the staging area. Branching & Merging Develop skills in creating branches for new features, fixing bugs in isolation, and merging changes back into the main codebase without conflicts. GitHub Collaboration Learn to use GitHub for remote repositories, enabling collaboration with other developers through pull requests and code reviews. This one-hour intensive session will transform how you manage your code. Version control is an essential skill for professional developers, allowing for collaborative work, tracking changes, and maintaining project history. You'll set up a GitHub repository for your To-Do List project, practice pushing code, and work with branches4preparing you for real-world development workflows used in professional settings. Server-Side Development with Node.js Introduction to Node.js Understand server-side JavaScript and the Node.js runtime environment that allows JavaScript to run outside the browser. Express.js Framework Learn to create robust web servers using Express.js, handling routes, middleware, and serving static files efficiently. Building APIs Develop RESTful APIs that follow industry standards, implementing routes for data operations that will power your web applications. Authentication Basics Implement user authentication to secure your applications, protecting sensitive routes and user data. This four-hour module introduces you to the powerful world of server-side development with Node.js and Express. You'll build a functional API for your To-Do List application, handling HTTP requests and implementing basic authentication mechanisms. By the end of this session, you'll understand how to create efficient backend services that can power dynamic web applications, a crucial skill for full-stack development. RESTful API Development REST Principles Understand the architectural constraints that define RESTful systems, including statelessness, client-server separation, and uniform interfaces. Learn how these principles create scalable, maintainable APIs. CRUD Operations Master the implementation of Create, Read, Update, and Delete operations through appropriate HTTP methods (GET, POST, PUT, DELETE). Learn how these operations map to database interactions. API Best Practices Develop skills in designing intuitive endpoints, implementing proper status codes, handling errors gracefully, and validating input data to create robust, professional-grade APIs. In this three-hour session, you'll expand your Express.js skills to build a complete RESTful API for your To-Do List application. You'll implement endpoints for creating, retrieving, updating, and deleting tasks, following industry-standard practices. The homework assignment will challenge you to implement comprehensive error handling and validation, ensuring your API is robust and secure4skills that are highly valued in professional development environments. Database Integration with MongoDB NoSQL Database Concepts Understand document-oriented databases and how they differ from traditional relational databases. Learn when to use MongoDB and its advantages for certain applications. Explore the flexible schema design that allows for rapid iteration and adaptation to changing requirements 4perfect for modern agile development. MongoDB Operations Master CRUD operations in MongoDB, working with collections and documents. Learn to query data efficiently using MongoDB's powerful query language. Practice creating, updating, and deleting documents programmatically, building the skills needed to work with real-world data storage challenges. Mongoose ODM Leverage Mongoose to create schemas, models, and validation rules that bring structure to MongoDB data. Implement middleware for pre and post-processing of data. Connect your Express API to MongoDB using Mongoose, creating a complete backend system for your To- Do List application with persistent data storage. These six hours of database training will transform your applications by adding persistent data storage. You'll create a MongoDB database for your To-Do List, define schemas with Mongoose, and integrate everything with your Express API. User Authentication with JWT This four-hour module focuses on implementing secure user authentication using JWT. You'll learn how tokens provide stateless authentication, allowing your API to verify users without maintaining session state on the server. By adding authentication to your To-Do List API, you'll ensure that users can only access their own tasks. The homework assignment challenges you to implement role-based authorization, giving you experience with more complex permission systems used in enterprise applications. JWT Fundamentals Understand how JSON Web Tokens work for secure information transmission between parties User Authentication Implement secure login and registration systems with password hashing Route Protection Create middleware to verify tokens and restrict access to protected resources Role-Based Access Implement authorization systems that control user permissions based on roles Front-End Development with React React Fundamentals Component-based architecture for building interfaces JSX & Props Writing declarative UI with JSX and component data flow 3 State Management Managing application data and component lifecycle Forms & Events Handling user input and interaction patterns This comprehensive five-hour session introduces you to React, today's most popular front-end library. You'll learn how React's component-based architecture revolutionizes UI development by breaking interfaces into reusable, manageable pieces. Through building a front-end for your To-Do List application, you'll gain practical experience with React's core concepts. You'll create components, manage state, handle user interactions, and see how React's virtual DOM provides exceptional performance. The homework will challenge you to implement filtering and sorting features, giving you experience with more advanced React patterns. Advanced React Techniques React Hooks Master useState, useEffect, useContext, and custom hooks to manage state and side effects in functional components. Learn how hooks simplify complex logic and promote code reuse across your application. React Router Implement client-side routing to create multi-page experiences within single-page applications. Build navigation systems with dynamic routes, route parameters, and nested routes. State Management Learn advanced state management techniques using Context API and reducers. Understand when to use global state versus component state, and how to structure complex application data. This four-hour advanced module builds on your React foundation, introducing powerful patterns for managing complex applications. You'll enhance your To-Do List application with proper routing and global state management using Context API. By implementing a separate \"Completed Tasks\" view, you'll practice creating multiple routes and managing application state across different components. These advanced techniques are essential for building production-ready React applications that scale with growing requirements. Connecting Front-End and Back-End HTTP Client Implementation Master Axios to make HTTP requests from your React application to your Express API. Learn to structure API calls, handle headers, and organize your service layer for clean code organization. State Synchronization Develop techniques for keeping your UI in sync with backend data. Implement optimistic updates for a responsive user experience while maintaining data integrity with the server. Error Handling & Loading States Create robust error handling strategies and loading indicators to provide feedback during asynchronous operations, ensuring a smooth user experience even when network issues occur. This three-hour session focuses on connecting your React frontend with your Express backend to create a cohesive full-stack application. You'll integrate all the components of your To-Do List app, enabling the frontend to create, read, update, and delete tasks through your API. The homework assignment challenges you to optimize your API requests with proper loading states and error messages, teaching you how to handle the complexities of real-world network communications. These skills are crucial for building professional applications that provide excellent user experiences even in challenging network conditions. Deployment and Production Hosting Platforms Explore popular hosting solutions like Heroku for backend services and Vercel for React applications. Learn the advantages and limitations of different platforms to make informed deployment decisions. Environment Configuration Master the use of environment variables to securely manage sensitive information like API keys and database credentials. Configure your application for different environments (development, staging, production). 3 Database Deployment Set up MongoDB Atlas for production database hosting, implementing security best practices, connection pooling, and backup strategies to ensure data integrity. Domain & SSL Setup Configure custom domains and SSL certificates to provide secure, professional access to your applications. Understand DNS management and security requirements. This three-hour session prepares you for the critical step of deploying your application to production. You'll learn how to prepare your code for deployment, configure necessary environment variables, and use industry-standard hosting platforms. By deploying your To-Do List application to a live environment, you'll experience the complete development lifecycle from conception to production. The homework tasks will help you identify and resolve common deployment issues, building valuable troubleshooting skills. Final Capstone Project Blog Platform Create a full-featured blogging system with rich text editing, comments, user profiles, and categorized content. Implement search functionality and social sharing to enhance user engagement. Recipe Manager Build a recipe collection app with features like ingredient scaling, nutritional information, meal planning, and shopping list generation. Include image uploads for an appealing visual experience. Expense Tracker Develop a financial management tool with expense categorization, budget planning, data visualization, and financial insights. Implement recurring transactions and export functionality. The culmination of your bootcamp journey is this six-hour capstone project, where you'll apply all the skills you've learned to build a complete MERN stack application. Working in small teams, you'll experience collaborative development while creating a complex, feature-rich application. Your project must include full CRUD operations, user authentication, responsive design, and deployment to a live server. This comprehensive challenge will solidify your skills and provide an impressive portfolio piece to showcase to potential employers. Student Success Stories Hear what our current undergraduate students have to say about their full stack development journey \"This program has completely transformed my educational path. I came in with zero coding knowledge and now I'm building full stack applications while still completing my degree. The hands-on projects are already building an impressive portfolio that's catching recruiters' attention!\" Riya Das Information Technology \"The comprehensive curriculum gives me exactly what I need to complement my regular studies. The instructor is incredible4always available to help troubleshoot and explain complex concepts. I'm already applying what I've learned in my university hackathons.\" Swastika Routrey \" Information Technology \"As a non-traditional student changing majors, I was worried about catching up in tech courses. This program makes it possible with its part-time format and practical approach. I'm able to balance my regular coursework while developing valuable MERN stack skills.\" Saime Shaik \" Mechanical Engineering \"What impresses me most is how the curriculum builds systematically from fundamentals to advanced concepts. Each module connects to the next, and I'm gaining confidence to build complete applications even before finishing my degree program.\" Anirudh \" Computer Science Program Structure & Pricing Our program maximizes learning efficiency through logical progression from fundamentals to advanced techniques. Regular projects ensure practical application of skills throughout the curriculum. 51 Total Hours Intensive training 6 Projects Portfolio-ready work 12 Weeks Part-time format 4000+GST Investment Payment plans available Module Hours Project Foundations: HTML/CSS 6 Personal Portfolio JavaScript Fundamentals 6 Interactive Web App Server-Side Development 8 API Integration Database Integration 8 Data Management System Front-End with React 10 Single Page Application Full Stack Integration 4 - Deployment 3 - Capstone Project 6 Complete Web Application Certifications After Finishing Our Course you'll earn a Certificate. It Proves Your Skills and Helps You Get Better Jobs or Promotions Showcase Knowledge Validate your expertise with industry-recognized credentials. Boost Your CV Enhance your resume and stand out to employers. 3 Advance Your Career Open doors to new opportunities and career growth. Contact Us Ready to start your learning journey? Reach out to us today ! Phone:- 7892227891 ( Tue-Sun (11:30Am to 8:30Pm) Email:- operations@smarted.pro Website www.smarted.in and www.smarted.pro Please Note That the Payment for this Service is non-refundable. once processed, refunds will not be issued at any Circumstances*",
+      "projects": [
+        "Real-world frontend and backend web applications",
+        "Industry-oriented MERN stack projects",
+        "Authentication and database-driven applications",
+        "Portfolio-ready deployment projects"
+      ],
+      "skills_taught": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "REST API Development",
+        "JWT Authentication",
+        "Git & GitHub",
+        "Cloud Deployment"
+      ],
+      "tools_used": [
+        "React",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Git",
+        "GitHub",
+        "JWT",
+        "Axios",
+        "Mongoose",
+        "Vercel",
+        "Heroku",
+        "MongoDB Atlas"
+      ],
+      "curriculum": [
+        {
+          "module": "HTML & CSS Foundations",
+          "topics": [
+            "Semantic HTML",
+            "Responsive CSS",
+            "Flexbox",
+            "Animations"
+          ]
+        },
+        {
+          "module": "JavaScript Fundamentals",
+          "topics": [
+            "DOM Manipulation",
+            "ES6+",
+            "Async/Await",
+            "Events"
+          ]
+        },
+        {
+          "module": "Backend Development",
+          "topics": [
+            "Node.js",
+            "Express.js",
+            "REST APIs",
+            "Authentication"
+          ]
+        },
+        {
+          "module": "React Development",
+          "topics": [
+            "Components",
+            "Hooks",
+            "State Management",
+            "Routing"
+          ]
+        },
+        {
+          "module": "Deployment",
+          "topics": [
+            "MongoDB Atlas",
+            "Vercel",
+            "Environment Variables",
+            "CI/CD"
+          ]
+        }
+      ]
+    },
+    {
+      "status": "active",
+      "difficulty": "From scratch to advanced",
+      "prerequisites": [],
+      "target_students": "College students from any major",
+      "duration_months": 3,
+      "training_months": 2,
+      "internship_months": 1,
+      "language": "English",
+      "internship_included": true,
+      "certificate_included": true,
+      "lor_policy": "LOR is provided based on performance during the 3-month duration.",
+      "placement_assistance": true,
+      "placement_support_items": [
+        "Resume building session",
+        "Mock interview sessions"
+      ],
+      "course_url": null,
+      "slug": "game-development",
+      "title": "Game Development",
+      "category": "Game Development",
+      "short_description": "India's FASTEST GROWING E-learning Platform www.smarted.in BEFORE TRAINING NO PRIOR TRAINING REQUIRED TO CHOOSE YOUR CONVENIENCE INDUSTRIAL PROJECT REAL TIME BASED PROJECTS MINOR & MAJOR PROJECTS TRAINING SELF PACED/MENTOR 34+ HRS OF CONTENT LIFE TIME ACCESS FOR LMS PORTAL AFTER TRAINING TRAINING CERTIFICATE INTERNSHIP CERTIFICATE LETTER OF RECOMMANDATION PROGRAM STRUCTURE Game Development C#Basics || Installing Unity || Unity Hub introduction || Unity Interfaces || Game objects and basic compon",
+      "raw_brochure_text": "India's FASTEST GROWING E-learning Platform www.smarted.in BEFORE TRAINING NO PRIOR TRAINING REQUIRED TO CHOOSE YOUR CONVENIENCE INDUSTRIAL PROJECT REAL TIME BASED PROJECTS MINOR & MAJOR PROJECTS TRAINING SELF PACED/MENTOR 34+ HRS OF CONTENT LIFE TIME ACCESS FOR LMS PORTAL AFTER TRAINING TRAINING CERTIFICATE INTERNSHIP CERTIFICATE LETTER OF RECOMMANDATION PROGRAM STRUCTURE Game Development C#Basics || Installing Unity || Unity Hub introduction || Unity Interfaces || Game objects and basic components || Creating Prefab || Creating C#script || Package manager || Importing various types of 2D assets || Importing sprite sheets || Slicing sprite sheets || Introduction toTile Paint || Creating animations using sprite sheet,transform and bone rigging || Introduction to 2D Inverse Kinematics || Inverse Kinematics || Introduction to 2D Level Design || Introduction to 2D Physics, Rigidbody and 2D vectors || 2D Player controller || Camera controller || Placing traps || Enemy AI patrolling and attacking || Player jumping and shooting mechanics || Introduction to UI Canvas || Health system of player and enemies || Introduction to Audio system || Enemy and player damage || Score system Pick up gems and coins || Main Menu || Pause menu || Sound control systems || Input Binding || Player movement using joystick || Building a game for android. OUR COLLABORATOR..... Organaise and space for more...... Flamekeepers Private Limited Mentors from these MNCs Google & LinkedIn Reviews WITH OUR CERTIFICATIONS PROGRAM PRICELIST M E N T O R L E D OVERALL FEES 9500/- + GST 6500/- + GST OFFERED FEES Easy Installment method & payment options available i.e Rs 1000 at the time of Pre-Registration.The PENDING FEES need to be paid within 5-7 days from the date of registration . 30 + H o urs o f O n lin e Live m en to r train in g 30 + H o urs o f vid eo co n ten t access Minor & Major Project 2 m onths internship Life Time LMS access C ertificate for course com pletion Internship com pletion certificate LO R (Letter of R ecom ndation) YOU CAN ENROL JUST PAYING RS. 1000/- + GST Be Smart. Be at SmartED. You join us from ZERO and we make you a HERO. www.smarted.in Click on the icons to visit our pages",
+      "projects": [
+        "2D and 3D game development projects",
+        "Mobile and PC game prototypes",
+        "Physics and animation-based game systems",
+        "Industry-oriented Unity game projects"
+      ],
+      "skills_taught": [
+        "Unity Development",
+        "2D Game Design",
+        "C# Programming",
+        "Animation",
+        "Game Physics"
+      ],
+      "tools_used": [
+        "Unity",
+        "Unity Hub",
+        "C#",
+        "Tilemap",
+        "RigidBody2D",
+        "Animator"
+      ],
+      "curriculum": [
+        {
+          "module": "Unity Basics",
+          "topics": [
+            "Unity Interface",
+            "GameObjects",
+            "Prefabs"
+          ]
+        },
+        {
+          "module": "2D Development",
+          "topics": [
+            "Sprites",
+            "Tilemaps",
+            "Animation"
+          ]
+        },
+        {
+          "module": "Game Mechanics",
+          "topics": [
+            "Player Controls",
+            "Enemy AI",
+            "Physics"
+          ]
+        },
+        {
+          "module": "UI & Audio",
+          "topics": [
+            "Canvas",
+            "Health System",
+            "Menus"
+          ]
+        },
+        {
+          "module": "Mobile Deployment",
+          "topics": [
+            "Android Build",
+            "Joystick Controls"
+          ]
+        }
+      ]
+    },
+    {
+      "status": "active",
+      "difficulty": "From scratch to advanced",
+      "prerequisites": [],
+      "target_students": "College students from any major",
+      "duration_months": 3,
+      "training_months": 2,
+      "internship_months": 1,
+      "language": "English",
+      "internship_included": true,
+      "certificate_included": true,
+      "lor_policy": "LOR is provided based on performance during the 3-month duration.",
+      "placement_assistance": true,
+      "placement_support_items": [
+        "Resume building session",
+        "Mock interview sessions"
+      ],
+      "course_url": null,
+      "slug": "iot",
+      "title": "Internet of Things",
+      "category": "IoT & Embedded",
+      "short_description": "INTERNET OFTHINGS 2023 PRESENTED BY: SmartED Improving lives through Learning. We are always Inspired by the world and people us. Celebrating e- Learning excellence in Personal. We are here to meet your demand and teach the most beneficial way for you in Personal. Our goal is to learn the next generation of creative professionals for a future in any industry. We offer course in most demanded industries. Whether begin to your journey on our courses website or choose the flexibility of video learn",
+      "raw_brochure_text": "INTERNET OFTHINGS 2023 PRESENTED BY: SmartED Improving lives through Learning. We are always Inspired by the world and people us. Celebrating e- Learning excellence in Personal. We are here to meet your demand and teach the most beneficial way for you in Personal. Our goal is to learn the next generation of creative professionals for a future in any industry. We offer course in most demanded industries. Whether begin to your journey on our courses website or choose the flexibility of video learning our courses are designed to help you along your path. WHO WE ARE WHY US? Most Involved Teachers Large Selection of Courses Large Selection of Courses Key features are the ability to develop relationships with their students, patient, caring and kind knowledge offer learner engaging students of their. Key features are the ability to develop relationships with their students, patient, caring and kind knowledge offer learner engaging students of their. Key features are the ability to develop relationships with their students, patient, caring and kind knowledge offer learner engaging students of their. 150k+ 100k+ 200+ Understanding the Internet of Things Applications of IoT Architecture and Components of IoT IoT Ecosystem Electronic Components Sensors and Actuators Basic Circuit Design Microcontrollers and Development Boards 2 1 Introduction to IoT Fundamentals of Electronics and Hardware COURSE CURRICULUM IoT Platforms (Microsoft Azure IoT, AWS IoT, Google Cloud IoT, etc.) Cloud Computing and IoT Data Analytics and Machine Learning for IoT Edge Computing and Fog Computing for IoT Wireless Networking Technologies (Wi-Fi, Bluetooth, Zigbee, LoRaWAN, etc.) Wired Networking Technologies (Ethernet, Modbus, CAN, etc.) Communication Protocols for IoT (MQTT, CoAP, HTTP, AMQP, etc.) COURSE CURRICULUM 4 3 Networking and Communication Protocols for IoT IoT Platforms and Cloud Services Security Risks and Threats in IoT IoT Security Best Practices Cryptography for IoT Security IoT Security Tools and Technologies Python for IoT C/C++ for IoT Node.js for IoT IoT Frameworks (Arduino, Raspberry Pi, Node-RED, etc.) IoT Security IoT Programming Languages and Frameworks 6 5 COURSE CURRICULUM Overview of IIoT Applications of IIoT Components and Architecture of IIoT Communication and Networking in IIoT Challenges and Opportunities in IIoT Idea Generation and Concept Development Prototyping and Testing Implementation and Deployment Project Management and Maintenance Case Studies and Real-World Examples Industrial IoT (IIoT) IoT Project Development 7 8 COURSE CURRICULUM Edge Intelligence Digital Twin Technology Blockchain and IoT 5G and IoT Smart Cities and IoT Emerging Trends and Future of IoT COURSE CURRICULUM 9 +91 info@Smarted.pro www.smarted.in Banglore Follow Us Contact Information Find Contact info CONTACT US",
+      "projects": [
+        "Smart automation and IoT device projects",
+        "Sensor-based monitoring systems",
+        "Cloud-connected embedded projects",
+        "Real-world IoT integration systems"
+      ],
+      "skills_taught": [
+        "IoT Architecture",
+        "Embedded Programming",
+        "Cloud IoT",
+        "Networking Protocols"
+      ],
+      "tools_used": [
+        "Arduino",
+        "Raspberry Pi",
+        "Node-RED",
+        "AWS IoT",
+        "Azure IoT",
+        "MQTT"
+      ],
+      "curriculum": [
+        {
+          "module": "IoT Fundamentals",
+          "topics": [
+            "IoT Ecosystem",
+            "Sensors",
+            "Actuators"
+          ]
+        },
+        {
+          "module": "Networking",
+          "topics": [
+            "MQTT",
+            "HTTP",
+            "Bluetooth",
+            "LoRaWAN"
+          ]
+        },
+        {
+          "module": "Programming",
+          "topics": [
+            "Python",
+            "C/C++",
+            "Node.js"
+          ]
+        },
+        {
+          "module": "Cloud & Security",
+          "topics": [
+            "Edge Computing",
+            "IoT Security",
+            "Cryptography"
+          ]
+        },
+        {
+          "module": "Industrial IoT",
+          "topics": [
+            "IIoT",
+            "Smart Cities",
+            "5G"
+          ]
+        }
+      ]
+    },
+    {
+      "status": "active",
+      "difficulty": "From scratch to advanced",
+      "prerequisites": [],
+      "target_students": "College students from any major",
+      "duration_months": 3,
+      "training_months": 2,
+      "internship_months": 1,
+      "language": "English",
+      "internship_included": true,
+      "certificate_included": true,
+      "lor_policy": "LOR is provided based on performance during the 3-month duration.",
+      "placement_assistance": true,
+      "placement_support_items": [
+        "Resume building session",
+        "Mock interview sessions"
+      ],
+      "course_url": null,
+      "slug": "digital-marketing",
+      "title": "Digital Marketing",
+      "category": "Marketing",
+      "short_description": "@SmartEd www.SmartEd.in DIGITAL MARKETING Join Us Now SmartED is the ultimate destination for individuals seeking to excel in various domains such as product, growth, design, management, business, tech, and data. It serves as a hub where one can acquire knowledge and unleash their creative potential under the guidance of industry-leading experts. Whether your goal is to enhance your skills, expand your horizons, or drive innovation, SmartED provides the ideal environment for learning and creatin",
+      "raw_brochure_text": "@SmartEd www.SmartEd.in DIGITAL MARKETING Join Us Now SmartED is the ultimate destination for individuals seeking to excel in various domains such as product, growth, design, management, business, tech, and data. It serves as a hub where one can acquire knowledge and unleash their creative potential under the guidance of industry-leading experts. Whether your goal is to enhance your skills, expand your horizons, or drive innovation, SmartED provides the ideal environment for learning and creating alongside the best in the field. About Us providing personalized and engaging learning experiences for students of all ages. By leveraging digital tools, virtual platforms, and data-driven insights. The vision of SmartEd Innovations is to revolutionize education through the seamless integration of technology, Vision Mission Our Vision & Mission We have helped millions of people worldwide unlock technical skills Course Curriculum DIGITAL MARKETING Overview of digital marketing and its importance Digital marketing vs. traditional marketing Digital marketing channels and their advantages Understanding the customer journey in the digital age Project: Conduct a digital marketing audit for a small business, analyzing their current online presence and identifying areas for improvement. Introduction to Digital Marketing1 DIGITAL MARKETING Importance of website optimization for digital marketing User experience (UX) principles and best practices Mobile optimization and responsive design Conversion rate optimization (CRO) techniques Project: Perform a website audit and optimize the website for better user experience and conversion rates, incorporating best practices for mobile responsiveness. Website Optimization and User Experience2 Introduction to SEO and its role in digital marketing On-page SEO techniques (keyword research, meta tags, content optimization) Off-page SEO techniques (link building, social signals) Technical SEO considerations (site structure, page speed, XML sitemaps) Project: Conduct keyword research and optimize website content and meta tags for improved search engine rankings. Implement off-page SEO strategies such as building quality backlinks. Search Engine Optimization (SEO)3 DIGITAL MARKETING Introduction to PPC advertising and its benefits Google Ads (formerly Google AdWords) and Bing Ads Keyword research and selection Ad creation, targeting, and bidding strategies Conversion tracking and optimization Project: Set up a Google Ads campaign for a specific product or service, including keyword research, ad creation, targeting, and monitoring of campaign performance. Pay-Per-Click Advertising (PPC)4 DIGITAL MARKETING Overview of major social media platforms (Facebook, Instagram, Twitter, LinkedIn) Creating effective social media strategies Content creation and curation for social media Social media advertising and targeting options Social media analytics and measuring ROI Project: Develop a social media marketing plan for a business, create engaging content, and run paid social media campaigns to increase brand awareness and engagement. Social Media Marketing (SMM)5 DIGITAL MARKETING 6. Importance of email marketing in digital campaigns Building an email list and segmentation strategies Effective email copywriting and design Email automation and personalization Email marketing analytics and performance tracking Project: Create an email marketing campaign, including list building, segmentation, and personalized email sequences to nurture leads and drive conversions. Email Marketing6 DIGITAL MARKETING Understanding content marketing and its role in digital marketing Developing a content marketing strategy Creating high-quality and engaging content Content distribution and promotion techniques Content marketing measurement and ROI tracking Project: Develop a content marketing plan, create valuable content assets (blog posts, infographics, videos), and promote them through various channels to attract and engage the target audience. Content Marketing7 DIGITAL MARKETING Introduction to influencer marketing and its benefits Identifying and partnering with influencers Creating effective influencer marketing campaigns Negotiating contracts and measuring campaign success Project: Develop an influencer marketing campaign, identify relevant influencers, establish partnerships, and measure the impact of the campaign on brand visibility and engagement. Influencer Marketing8 DIGITAL MARKETING Tools and techniques for social media management Social media listening and monitoring Engaging and building a community on social media Reputation management and handling negative feedback Project: Manage social media accounts for a brand, engage with the audience, respond to inquiries and comments, and build an online community around the brand. Social Media Management and Community Building9 DIGITAL MARKETING Introduction to digital analytics and tracking tools (e.g., Google Analytics) Setting up analytics tracking and goals Analyzing website and campaign performance data Data-driven decision making and optimization strategies Project: Set up Google Analytics for a website, define relevant goals, track key metrics, and analyze the data to make data-driven marketing decisions and optimize campaigns. Digital Analytics and Data-driven Marketing10 DIGITAL MARKETING Introduction to CRO and its importance Understanding user behavior and conducting user testing A/B testing and multivariate testing techniques Optimizing landing pages and conversion funnels Project: Optimize a landing page using CRO techniques, conduct A/B tests to compare different variations, and analyze the results to improve conversion rates. Conversion Rate Optimization (CRO)11 DIGITAL MARKETING Remarketing and behavioural targeting Video marketing and YouTube advertising Mobile marketing and app promotion Local SEO and local marketing strategies Emerging trends in digital marketing (e.g., voice search, artificial intelligence) Project: Develop an advanced digital marketing strategy incorporating remarketing campaigns, video advertising on platforms like YouTube, and mobile marketing techniques tailored to a specific target audience. Advanced Digital Marketing Strategies12 DIGITAL MARKETING Our Alumni Work At - Contact Us +91 7892227891 info@smarted.in https://www.smarted.in 1st floor, Oyo workflow, Opp to nexus mall, Koramangala, Bangalore",
+      "projects": [
+        "SEO and social media marketing campaigns",
+        "Performance marketing case studies",
+        "Content and branding strategy projects",
+        "Analytics and growth optimization projects"
+      ],
+      "skills_taught": [
+        "SEO",
+        "Social Media Marketing",
+        "Google Ads",
+        "Email Marketing",
+        "Analytics"
+      ],
+      "tools_used": [
+        "Google Analytics",
+        "Google Ads",
+        "Facebook Ads",
+        "Instagram",
+        "YouTube"
+      ],
+      "curriculum": [
+        {
+          "module": "Digital Marketing Basics",
+          "topics": [
+            "Marketing Channels",
+            "Customer Journey"
+          ]
+        },
+        {
+          "module": "SEO & PPC",
+          "topics": [
+            "Keyword Research",
+            "Google Ads",
+            "Backlinks"
+          ]
+        },
+        {
+          "module": "Social Media",
+          "topics": [
+            "Facebook",
+            "Instagram",
+            "LinkedIn"
+          ]
+        },
+        {
+          "module": "Content & Email Marketing",
+          "topics": [
+            "Campaigns",
+            "Automation",
+            "Copywriting"
+          ]
+        },
+        {
+          "module": "Analytics",
+          "topics": [
+            "Google Analytics",
+            "ROI",
+            "CRO"
+          ]
+        }
+      ]
+    },
+    {
+      "status": "active",
+      "difficulty": "From scratch to advanced",
+      "prerequisites": [],
+      "target_students": "College students from any major",
+      "duration_months": 3,
+      "training_months": 2,
+      "internship_months": 1,
+      "language": "English",
+      "internship_included": true,
+      "certificate_included": true,
+      "lor_policy": "LOR is provided based on performance during the 3-month duration.",
+      "placement_assistance": true,
+      "placement_support_items": [
+        "Resume building session",
+        "Mock interview sessions"
+      ],
+      "course_url": null,
+      "slug": "artificial-intelligence",
+      "title": "Artificial Intelligence",
+      "category": "Artificial Intelligence",
+      "short_description": "www.SmartEd.in Artificial Intelligence @SmartEd Join Us Now SmartED is the ultimate destination for individuals seeking to excel in various domains such as product, growth, design, management, business, tech, and data. It serves as a hub where one can acquire knowledge and unleash their creative potential under the guidance of industry-leading experts. Whether your goal is to enhance your skills, expand your horizons, or drive innovation, SmartED provides the ideal environment for learning and c",
+      "raw_brochure_text": "www.SmartEd.in Artificial Intelligence @SmartEd Join Us Now SmartED is the ultimate destination for individuals seeking to excel in various domains such as product, growth, design, management, business, tech, and data. It serves as a hub where one can acquire knowledge and unleash their creative potential under the guidance of industry-leading experts. Whether your goal is to enhance your skills, expand your horizons, or drive innovation, SmartED provides the ideal environment for learning and creating alongside the best in the field. About Us The vision of SmartEd Innovations is to revolutionize education through the seamless integration of technology, Vision providing personalized and engaging learning experiences for students of all ages. By leveraging digital tools, virtual platforms, and data-driven insights. Mission We have helped millions of people worldwide unlock technical skills Our Vision & Mission Course Curriculum Basics of Python: syntax, variables, data types, functions classes, exception handling Control structures: loops, conditionals Data structures: lists, tuples, dictionaries, sets Introduction to Python1. Project A simple calculator Artificial Intelligence Course Curriculum Libraries: NumPy, pandas Data cleaning and pre-processing Exploratory data analysis Visualization with Matplotlib, Seaborn Python for Data Analysis2. Project Data Cleaning and Exploratory Analysis on a public dataset Artificial Intelligence Course Curriculum History of AI Types of AI: Narrow AI, General AI, Superintelligent AI Agent architectures: Simple reflex agents, Model-based agents, Goal-based agents, Utility-based agents Introduction to Artificial Intelligence3 Project Design and simulation of a simple reflex agent (like a vacuum cleaner robot) Artificial Intelligence Search and Problem-Solving in AI4. Search algorithms: Breadth-First Search, Depth-First Search, Uniform Cost Search, A* Search Adversarial search: Minimax algorithm, Alpha-Beta pruning Constraint satisfaction problems Project Artificial Intelligence Building a pathfinding application using A* Search Knowledge Representation and Reasoning5. Logic and Inference: Propositional logic, First-order logic Semantic Networks and Frames Rule-Based Systems Ontologies Project Artificial Intelligence Build a rule-based expert system Course Curriculum Classical planning Partial-order planning Planning and acting in the real world Markov Decision Processes Planning and Decision Making6 Project Developing a simple planning system for a logistics problem Artificial Intelligence Course Curriculum Basics of machine learning Types of machine learning: supervised unsupervised, semi-supervised, reinforcement Introduction to Scikit-Learn Train/Test split, cross-validation Introduction to Machine Learning7 Project Exploratory Data Analysis and Preprocessing on a dataset for future Machine Learning tasks Artificial Intelligence Supervised Learning8. Supervised Learning: Regression and Classification Basic ML algorithms: Linear Regression (for regression) Logistic Regression, and Decision Trees (for classification) Metrics for model evaluation: Accuracy, Precision, Recall, F1 Score (for classification), Mean Absolute Error, Mean Squared Error, R2 Score (for regression) Project Artificial Intelligence Predicting if a tumor is malignant or benign using the Breast Cancer Wisconsin Intermediate Machine Learning9. More ML algorithms: Random Forest, SVM, K-Nearest Neighbors Overfitting, Underfitting, Bias-Variance Tradeoff Regularization techniques Feature selection, dimensionality reduction Project Artificial Intelligence Predicting customer churn for a telecom company Course Curriculum Clustering techniques: K-means Hierarchical clustering, DBSCAN Association rules and Apriori Algorithm Principal Component Analysis Unsupervised Learning10 Project Customer segmentation for a retail company Artificial Intelligence Course Curriculum Basics of neural networks: architecture, activation functions, forward and backpropagation Introduction to TensorFlow and Keras Building a basic neural network Project Introduction to Neural Networks and Deep Learning 11 Customer segmentation for a retail company Artificial Intelligence Course Curriculum Basics of CNNs: Convolutional layer pooling layer, fully connected layer Image classification, object detection Convolutional Neural Networks)12 Project Build a facial recognition system Artificial Intelligence Course Curriculum Introduction to OpenCV Image Segmentation, Object Detection Image Recognition Edge detection,HOG features, etc. Advanced CNN architectures: Inception V3, VGG, ResNet Advanced Computer Vision I13 Project Image recognition task on a public dataset Artificial Intelligence Advanced Computer Vision II14 Deep Learning for Object Detection: R-CNN Fast R-CNN, Faster R-CNN, SSD, YOLO Semantic and Instance Segmentation: U-Net, Mask R-CNN Project Artificial Intelligence Predicting customer churn for a telecom company Project Natural Language Processing15 Basics of NLP: tokenization, stemming, lemmatization, stop words Vectorization techniques: Bag of Words, TF-IDF Introduction to word embeddings Sentiment Analysis Artificial Intelligence Sentiment analysis on movie reviews Course Curriculum Project Introduction to robotics Sensors and actuators Robot localization and navigation Robotics and Perception16 Design a robot navigation strategy for a simple maze problem Artificial Intelligence Course Curriculum Project Distributed problem-solving Game Theory basics Cooperative and competitive multi-agent systems Multi-agent Systems17 Design a simple cooperative multi-agent system Artificial Intelligence Course Curriculum Project Overview of cloud-based AI services (AWS, Google Cloud, Microsoft Azure) Deploying AI models: understanding the needs for deployment, strategies for deployment AI project lifecycle: problem definition, data acquisition, modeling, deployment, monitoring AI in Practice18 Deployment of a machine learning model as a web service Artificial Intelligence Our Alumni Work At - Contact Us +91 7892227891 info@smarted.in 1st floor, Oyo workflow, Opp to nexus mall, Koramangala, Bangalore https://www.smarted.in",
+      "projects": [
+        "AI and machine learning based real-world applications",
+        "Data-driven intelligent system projects",
+        "Computer vision and NLP mini projects",
+        "Industry-oriented AI deployment projects"
+      ],
+      "skills_taught": [
+        "Python Programming",
+        "Machine Learning",
+        "Deep Learning",
+        "Computer Vision",
+        "Natural Language Processing",
+        "Data Analysis",
+        "AI Model Deployment"
+      ],
+      "tools_used": [
+        "Python",
+        "NumPy",
+        "Pandas",
+        "Matplotlib",
+        "Seaborn",
+        "Scikit-Learn",
+        "TensorFlow",
+        "Keras",
+        "OpenCV"
+      ],
+      "curriculum": [
+        {
+          "module": "Python Basics",
+          "topics": [
+            "Variables",
+            "Functions",
+            "Loops",
+            "Exception Handling"
+          ]
+        },
+        {
+          "module": "Data Analysis",
+          "topics": [
+            "NumPy",
+            "Pandas",
+            "Visualization"
+          ]
+        },
+        {
+          "module": "Machine Learning",
+          "topics": [
+            "Regression",
+            "Classification",
+            "Evaluation Metrics"
+          ]
+        },
+        {
+          "module": "Deep Learning",
+          "topics": [
+            "Neural Networks",
+            "TensorFlow",
+            "CNNs"
+          ]
+        },
+        {
+          "module": "NLP & Robotics",
+          "topics": [
+            "Sentiment Analysis",
+            "Word Embeddings",
+            "Robot Navigation"
+          ]
+        }
+      ]
+    },
+    {
+      "status": "active",
+      "difficulty": "From scratch to advanced",
+      "prerequisites": [],
+      "target_students": "College students from any major",
+      "duration_months": 3,
+      "training_months": 2,
+      "internship_months": 1,
+      "language": "English",
+      "internship_included": true,
+      "certificate_included": true,
+      "lor_policy": "LOR is provided based on performance during the 3-month duration.",
+      "placement_assistance": true,
+      "placement_support_items": [
+        "Resume building session",
+        "Mock interview sessions"
+      ],
+      "course_url": null,
+      "slug": "autocad",
+      "title": "AutoCAD",
+      "category": "Design & CAD",
+      "short_description": "@SmartEd www.SmartEd.in AUTOCAD Join Us Now SmartED is the ultimate destination for individuals seeking to excel in various domains such as product, growth, design, management, business, tech, and data. It serves as a hub where one can acquire knowledge and unleash their creative potential under the guidance of industry-leading experts. Whether your goal is to enhance your skills, expand your horizons, or drive innovation, SmartED provides the ideal environment for learning and creating alongsid",
+      "raw_brochure_text": "@SmartEd www.SmartEd.in AUTOCAD Join Us Now SmartED is the ultimate destination for individuals seeking to excel in various domains such as product, growth, design, management, business, tech, and data. It serves as a hub where one can acquire knowledge and unleash their creative potential under the guidance of industry-leading experts. Whether your goal is to enhance your skills, expand your horizons, or drive innovation, SmartED provides the ideal environment for learning and creating alongside the best in the field. About Us providing personalized and engaging learning experiences for students of all ages. By leveraging digital tools, virtual platforms, and data-driven insights. The vision of SmartEd Innovations is to revolutionize education through the seamless integration of technology, Vision Mission Our Vision & Mission We have helped millions of people worldwide unlock technical skills Course Curriculum AUTOCAD Overview of AutoCAD Understanding the AutoCAD interface Setting up and configuring AutoCAD settings Basic commands in AutoCAD Drawing lines, circles, and other shapes Using the erase, copy, move, and mirror commands Understanding layers, colors, and linetypes Introduction to AutoCAD Basic Drawing & Editing Commands2 1 Using Grid and Snap for precision input Using Ortho and Polar Tracking Using object snap for precision Using commands learned to create a simple drawing Setting up layers and using basic commands to construct the drawing Creating a Basic Drawing Drawing Precision in AutoCAD4 3 AUTOCAD Creating new objects from existing ones Using the trim and extend commands Stretching objects Creating and modifying layers Using layers to control the objects in a drawing Making Changes in Your Drawing Organizing your Drawing with Layers6 5 AUTOCAD Working with polylines Using arcs and splines Using hatches and gradients Creating a more complex drawing using the techniques learned Managing layers and objects Intermediate Drawing Advanced Object Types7 8 AUTOCAD Using grip editing Using offset and array commands Working with the Properties palette Using the Measure command Advanced Editing Commands Analyzing Model and Object Properties9 10 AUTOCAD Understanding blocks Creating and inserting blocks Using dynamic blocks Applying skills learned to create a complex, detailed drawing Using blocks and advanced commands to complete the drawing Inserting Blocks Creating a Detailed Drawing12 11 AUTOCAD Understanding Model Space and Paper Space Setting up viewports Printing the drawing Understanding scales and how they work in paper space Setting up a layout for printing Plotting the drawing Setting Up a Layout Printing and Plotting14 13 AUTOCAD Creating and editing attributes Working with external references Using tables in AutoCAD Working on a large project that requires advanced skills Applying all skills learned in the course to complete the project Advanced Topics Printing and Plotting16 15 AUTOCAD Our Alumni Work At - Contact Us +91 7892227891 info@smarted.in https://www.smarted.in 1st floor, Oyo workflow, Opp to nexus mall, Koramangala, Bangalore",
+      "projects": [
+        "Architectural and mechanical drafting projects",
+        "Industrial CAD design implementations",
+        "Detailed 2D and technical drawing projects",
+        "Professional layout and modeling assignments"
+      ],
+      "skills_taught": [
+        "2D Drafting",
+        "Technical Drawing",
+        "Layer Management",
+        "Plotting"
+      ],
+      "tools_used": [
+        "AutoCAD"
+      ],
+      "curriculum": [
+        {
+          "module": "AutoCAD Basics",
+          "topics": [
+            "Interface",
+            "Basic Commands",
+            "Drawing Tools"
+          ]
+        },
+        {
+          "module": "Precision Drawing",
+          "topics": [
+            "Grid",
+            "Snap",
+            "Object Tracking"
+          ]
+        },
+        {
+          "module": "Advanced Editing",
+          "topics": [
+            "Offset",
+            "Trim",
+            "Extend"
+          ]
+        },
+        {
+          "module": "Blocks & Layouts",
+          "topics": [
+            "Dynamic Blocks",
+            "Paper Space",
+            "Viewports"
+          ]
+        },
+        {
+          "module": "Advanced Topics",
+          "topics": [
+            "Attributes",
+            "External References",
+            "Tables"
+          ]
+        }
+      ]
+    },
+    {
+      "status": "active",
+      "difficulty": "From scratch to advanced",
+      "prerequisites": [],
+      "target_students": "College students from any major",
+      "duration_months": 3,
+      "training_months": 2,
+      "internship_months": 1,
+      "language": "English",
+      "internship_included": true,
+      "certificate_included": true,
+      "lor_policy": "LOR is provided based on performance during the 3-month duration.",
+      "placement_assistance": true,
+      "placement_support_items": [
+        "Resume building session",
+        "Mock interview sessions"
+      ],
+      "course_url": null,
+      "slug": "bioinformatics",
+      "title": "Bioinformatics",
+      "category": "Biotechnology",
+      "short_description": "@SmartEd www.SmartEd.in B IO -IN F O R M A T IC S INDUSTRIAL TRAINING PROGRAM Join Us Now SmartED is the ultimate destination for individuals seeking to excel in various domains such as product, growth, design, management, business, tech, and data. It serves as a hub where one can acquire knowledge and unleash their creative potential under the guidance of industry-leading experts. Whether your goal is to enhance your skills, expand your horizons, or drive innovation, SmartED provides the ideal ",
+      "raw_brochure_text": "@SmartEd www.SmartEd.in B IO -IN F O R M A T IC S INDUSTRIAL TRAINING PROGRAM Join Us Now SmartED is the ultimate destination for individuals seeking to excel in various domains such as product, growth, design, management, business, tech, and data. It serves as a hub where one can acquire knowledge and unleash their creative potential under the guidance of industry-leading experts. Whether your goal is to enhance your skills, expand your horizons, or drive innovation, SmartED provides the ideal environment for learning and creating alongside the best in the field. About Us providing personalized and engaging learning experiences for students of all ages. By leveraging digital tools, virtual platforms, and data-driven insights. The vision of SmartEd Innovations is to revolutionize education through the seamless integration of technology, Vision Mission Our Vision & Mission We have helped millions of people worldwide unlock technical skills Course Curriculum Overview of BioinformaticsRole in Modern Biology, Types of Biological Data (e.g., DNA, RNA, Proteins, Sequences, Structures) Databases in Bioinformatics and Data & File Formats- Different Bioinformatic Databases, Different types of file formats, where they are used. Introduction to Bioinformatics1 BIOINFORMATICS DNA Library Sequencing Types of Sequencing (Local and Global Alignment) Alignment- what is alignment, what are different types of alignment, and why and how do alignment using various online tools and offline tools? Sequencing2 BIOINFORMATICS Introduction to NGS Technologies (First Generation, Second Generation, third, and fourth generation) Quality Control and Preprocessing of NGS Data Next-Generation Sequencing Analysis using Bioinformatics 3 BIOINFORMATICS Data Retrieving4 Downloading and Installing (Ubuntu, R-studio, etc.)- Installing apps, and learning about app settings and how to use them (Basic Commands for apps)., Download prerequisite files for the project from different databases like GEO, ENA, etc. Ubuntu and R commands BIOINFORMATICS Differential Gene Expression Different Tools - their commands and how they work theoretically and practically o FastQC o Trimmomatic o Hisat2 o SAMtools o Stringtie o Ballgown Differential Gene Expression Pipeline 5 BIOINFORMATICS Differential gene expression analysis 6 Running the Pipeline- Different commands for different tools and how to use them for our data. Analyzing Results (Different tables, and Graphs) BIOINFORMATICS Our Alumni Work At - Contact Us +91 7892227891 info@smarted.in https://www.smarted.in 1st floor, Oyo workflow, Opp to nexus mall, Koramangala, Bangalore",
+      "projects": [
+        "Genomic and sequence analysis projects",
+        "Biological data interpretation systems",
+        "NGS and computational biology projects",
+        "Research-oriented bioinformatics workflows"
+      ],
+      "skills_taught": [
+        "NGS Analysis",
+        "Sequence Alignment",
+        "Gene Expression Analysis",
+        "Biological Data Processing"
+      ],
+      "tools_used": [
+        "Ubuntu",
+        "R Studio",
+        "FastQC",
+        "Hisat2",
+        "SAMtools",
+        "StringTie"
+      ],
+      "curriculum": [
+        {
+          "module": "Bioinformatics Basics",
+          "topics": [
+            "DNA",
+            "RNA",
+            "Biological Databases"
+          ]
+        },
+        {
+          "module": "Sequencing",
+          "topics": [
+            "Alignment",
+            "NGS",
+            "Sequence Analysis"
+          ]
+        },
+        {
+          "module": "Data Retrieval",
+          "topics": [
+            "Ubuntu",
+            "R Commands",
+            "GEO Databases"
+          ]
+        },
+        {
+          "module": "Gene Expression",
+          "topics": [
+            "FastQC",
+            "Trimmomatic",
+            "Ballgown"
+          ]
+        },
+        {
+          "module": "Analysis Pipeline",
+          "topics": [
+            "Differential Expression",
+            "Visualization"
+          ]
+        }
+      ]
+    },
+    {
+      "status": "active",
+      "difficulty": "From scratch to advanced",
+      "prerequisites": [],
+      "target_students": "College students from any major",
+      "duration_months": 3,
+      "training_months": 2,
+      "internship_months": 1,
+      "language": "English",
+      "internship_included": true,
+      "certificate_included": true,
+      "lor_policy": "LOR is provided based on performance during the 3-month duration.",
+      "placement_assistance": true,
+      "placement_support_items": [
+        "Resume building session",
+        "Mock interview sessions"
+      ],
+      "course_url": null,
+      "slug": "cloud-computing",
+      "title": "Cloud Computing",
+      "category": "Cloud Computing",
+      "short_description": "www.SmartEd.in Cloud Computing @SmartEd Join Us Now SmartED is the ultimate destination for individuals seeking to excel in various domains such as product, growth, design, management, business, tech, and data. It serves as a hub where one can acquire knowledge and unleash their creative potential under the guidance of industry-leading experts. Whether your goal is to enhance your skills, expand your horizons, or drive innovation, SmartED provides the ideal environment for learning and creating ",
+      "raw_brochure_text": "www.SmartEd.in Cloud Computing @SmartEd Join Us Now SmartED is the ultimate destination for individuals seeking to excel in various domains such as product, growth, design, management, business, tech, and data. It serves as a hub where one can acquire knowledge and unleash their creative potential under the guidance of industry-leading experts. Whether your goal is to enhance your skills, expand your horizons, or drive innovation, SmartED provides the ideal environment for learning and creating alongside the best in the field. About Us The vision of SmartEd Innovations is to revolutionize education through the seamless integration of technology, Vision providing personalized and engaging learning experiences for students of all ages. By leveraging digital tools, virtual platforms, and data-driven insights. Mission We have helped millions of people worldwide unlock technical skills Our Vision & Mission Course Curriculum Understanding the basics of cloud computing Different types of cloud services (IaaS, PaaS, SaaS) Major cloud providers (Amazon Web Services, Microsoft Azure, Google Cloud Platform) 1. Project Setting up an AWS/GCP/Azure account and deploying a simple static website. Cloud Computing Introduction to Cloud Computing Cloud Infrastructure2. Virtualization and hypervisors Infrastructure as a Service (IaaS) concepts Networking in the cloud (Virtual Private Cloud, subnets, security groups) Project Cloud Computing Creating and configuring virtual machines on AWS/GCP/Azure. Cloud Storage and Databases3. Cloud storage options (object storage, block storage) Relational and non-relational databases in the cloud Data backup and disaster recovery Project Cloud Computing Setting up a cloud-based storage solution and configuring a database instance. Cloud Application Development4. Introduction to Platform as a Service (PaaS) Development frameworks and tools for the cloud Continuous integration and deployment (CI/CD) pipelines (e.g., AWS Lambda, Azure Functions) Project Cloud Computing Building a serverless application using a cloud provider's PaaS offering. Cloud Security and Compliance5. Cloud security best practices Identity and Access Management (IAM) in the cloud Data encryption and key management Compliance considerations (e.g., GDPR, HIPAA) Project Cloud Computing Implementing security measures for a cloud-based application. Big Data and Analytics in the Cloud6. Introduction to big data concepts Cloud-based data analytics tools (e.g., AWS EMR, Google BigQuery) Real-time streaming and processing Project Cloud Computing Setting up a data pipeline for processing and analyzing large datasets. Cloud Native Architecture and Microservices7. Microservices architecture principles Containerization and orchestration (e.g., Docker, Kubernetes) Serverless computing and Function as a Service (FaaS) Project Cloud Computing Deploying a containerized application using Kubernetes or a serverless architecture. DevOps in the Cloud8. DevOps principles and practices Infrastructure as Code (IaC) using tools like Terraform or CloudFormation Monitoring and logging in the cloud Project Cloud Computing Implementing a CI/CD pipeline using infrastructure automation and monitoring tools. Advanced Topics in Cloud Computing9. Serverless computing patterns and best practices Hybrid and multi-cloud strategies Machine Learning and Artificial Intelligence in the cloud Project Cloud Computing Developing and deploying a machine learning model on a cloud platform. Cloud Governance and Cost Optimization10. Cloud governance frameworks and best practices Cost optimization strategies Performance monitoring and resource optimization Project Cloud Computing Implementing governance and cost optimization measures for a cloud-based environment. Serverless Computing and Event-Driven Architectures 11. Exploring serverless computing concepts and benefits Event-driven architectures and event sourcing Serverless frameworks and services (e.g., AWS Lambda, Azure Functions) Project Cloud Computing Building an event-driven application using serverless architecture. Cloud Migration Strategies and Best Practices12. Understanding the challenges and considerations of cloud migration Lift and shift vs. re-architecting approaches Cloud migration frameworks and tools Project Cloud Computing Planning and executing a cloud migration for an existing application. Our Alumni Work At - Contact Us +91 7892227891 info@smarted.in 1st floor, Oyo workflow, Opp to nexus mall, Koramangala, Bangalore https://www.smarted.in",
+      "projects": [
+        "Cloud infrastructure deployment projects",
+        "Containerized application projects",
+        "DevOps and automation projects",
+        "Cloud-native scalable applications"
+      ],
+      "skills_taught": [
+        "Cloud Infrastructure",
+        "DevOps",
+        "Cloud Security",
+        "Containerization",
+        "Serverless Computing"
+      ],
+      "tools_used": [
+        "AWS",
+        "Azure",
+        "Google Cloud",
+        "Docker",
+        "Kubernetes",
+        "Terraform",
+        "CloudFormation"
+      ],
+      "curriculum": [
+        {
+          "module": "Cloud Fundamentals",
+          "topics": [
+            "IaaS",
+            "PaaS",
+            "SaaS"
+          ]
+        },
+        {
+          "module": "Cloud Infrastructure",
+          "topics": [
+            "VMs",
+            "Networking",
+            "Storage"
+          ]
+        },
+        {
+          "module": "Cloud Development",
+          "topics": [
+            "Serverless",
+            "CI/CD",
+            "PaaS"
+          ]
+        },
+        {
+          "module": "Cloud Security",
+          "topics": [
+            "IAM",
+            "Encryption",
+            "Compliance"
+          ]
+        },
+        {
+          "module": "DevOps & Kubernetes",
+          "topics": [
+            "Containers",
+            "Orchestration",
+            "Monitoring"
+          ]
+        }
+      ]
+    },
+    {
+      "status": "active",
+      "difficulty": "From scratch to advanced",
+      "prerequisites": [],
+      "target_students": "College students from any major",
+      "duration_months": 3,
+      "training_months": 2,
+      "internship_months": 1,
+      "language": "English",
+      "internship_included": true,
+      "certificate_included": true,
+      "lor_policy": "LOR is provided based on performance during the 3-month duration.",
+      "placement_assistance": true,
+      "placement_support_items": [
+        "Resume building session",
+        "Mock interview sessions"
+      ],
+      "course_url": null,
+      "slug": "cyber-security",
+      "title": "Cyber Security",
+      "category": "Cybersecurity",
+      "short_description": "www.SmartEd.in Cybersecurity @SmartEd Join Us Now SmartED is the ultimate destination for individuals seeking to excel in various domains such as product, growth, design, management, business, tech, and data. It serves as a hub where one can acquire knowledge and unleash their creative potential under the guidance of industry-leading experts. Whether your goal is to enhance your skills, expand your horizons, or drive innovation, SmartED provides the ideal environment for learning and creating al",
+      "raw_brochure_text": "www.SmartEd.in Cybersecurity @SmartEd Join Us Now SmartED is the ultimate destination for individuals seeking to excel in various domains such as product, growth, design, management, business, tech, and data. It serves as a hub where one can acquire knowledge and unleash their creative potential under the guidance of industry-leading experts. Whether your goal is to enhance your skills, expand your horizons, or drive innovation, SmartED provides the ideal environment for learning and creating alongside the best in the field. About Us The vision of SmartEd Innovations is to revolutionize education through the seamless integration of technology, Vision providing personalized and engaging learning experiences for students of all ages. By leveraging digital tools, virtual platforms, and data-driven insights. Mission We have helped millions of people worldwide unlock technical skills Our Vision & Mission Course Curriculum Introduction to cybersecurity concepts and terminology Overview of common cybersecurity threats and attacks Cybersecurity ethics and legal considerations 1. Project Understanding the importance of cybersecurity and creating a basic security policy Cybersecurity Introduction to Cybersecurity Networking Fundamentals2. Introduction to networking concepts and protocols TCP/IP fundamentals Network devices and architecture Project Cybersecurity Setting up a small network and configuring network devices Linux Fundamentals3. Introduction to Linux operating system Command line basics and shell scripting File system management Project Cybersecurity Working with Linux commands and shell scripting Installation and Configuration of Kali Linux4. Preparing for installation of Kali Linux Step-by-step installation process Post-installation configuration and customization Tools: Kali Linux tools and repositories Project Cybersecurity Setting up a Kali Linux virtual machine for cybersecurity tasks Network Security5. Network security fundamentals: firewalls, IDS/IPS, VPNs Secure network design and architecture Network scanning and vulnerability assessment Tools: Wireshark, Nmap Project Cybersecurity Configuring and securing a network infrastructure Operating System Security6. Securing operating systems: Windows, Linux, macOS User and group management File system security Tools: Windows Defender, SELinux Project Cybersecurity Hardening and securing an operating system Web Application Security7. Common web application vulnerabilities: XSS, SQL injection, CSRF Web application penetration testing Secure coding practices and input validation Tools: Burp Suite, OWASP Zap Project Cybersecurity Identifying and fixing vulnerabilities in a web application Cryptography8. Basics of cryptography: encryption, hashing, digital signatures Cryptographic protocols: SSL/TLS, SSH, IPsec Public key infrastructure (PKI) and certificate management Tools: OpenSSL, GPG Project Cybersecurity Implementing secure communication using cryptographic techniques Threat Intelligence and Incident Response9. Cyber threat intelligence: collection, analysis, and dissemination of threat information Incident response lifecycle: preparation, identification, containment, eradication, recovery Digital forensics and evidence collection Tools: Splunk, Volatility Project Cybersecurity Developing an incident response plan and conducting a mock incident response exercise Malware Analysis and Reverse Engineering10. Types of malware: viruses, worms, Trojans, ransomware Static and dynamic malware analysis techniques Reverse engineering: disassembly, debugging Tools: IDA Pro, Cuckoo Sandbox Project Cybersecurity Analyzing and dissecting malware samples Wireless and Mobile Security11. Wireless network security: WEP, WPA, WPA2 Mobile device security: securing smartphones, tablets Mobile app security: secure coding practices, binary analysis Tools: Aircrack-ng, Android Debug Bridge (ADB) Project Cybersecurity Assessing the security of wireless networks and mobile devices Cloud Security12. Cloud computing security challenges and considerations Securing cloud infrastructure and services Identity and access management in the cloud Tools: AWS IAM, Azure Security Center Project Cybersecurity Configuring and securing a cloud environment IoT Security13. Security challenges in the Internet of Things (IoT) Securing IoT devices and networks Privacy and data protection in IoT Tools: Shodan, Firmware Analysis Toolkit (FAT) Project Cybersecurity Assessing and securing IoT devices and networks Social Engineering and Human Factors14. Social engineering techniques: phishing, pretexting, baiting Awareness and training for cybersecurity Psychological and human factors in cybersecurity Tools: Social-Engineer Toolkit (SET), Phishing Frenzy Project Cybersecurity Conducting a social engineering awareness campaign Ethical Hacking and Penetration Testing15. Introduction to ethical hacking and penetration testing Reconnaissance and information gathering Exploitation and post-exploitation techniques Tools: Kali Linux, Metasploit Framework Project Cybersecurity Conducting a penetration test on a target system Security Operations and Incident Management16. Security operations center (SOC) operations Log management and analysis Incident handling and response coordination Tools: Elastic Stack (ELK Stack), TheHive Project Cybersecurity Building a security operations center and incident response plan Governance, Risk, and Compliance17. Information security governance and management frameworks Risk assessment and management Compliance requirements and standards Tools: ISO/IEC 27001, Qualys Project Cybersecurity Developing an information security governance framework Course Curriculum Project Current trends and challenges in cybersecurity Emerging technologies and their impact on cybersecurity Cybersecurity career paths and professional development Emerging Trends in Cybersecurity18. Researching and presenting on an emerging cybersecurity topic Cybersecurity Our Alumni Work At - Contact Us +91 7892227891 info@smarted.in 1st floor, Oyo workflow, Opp to nexus mall, Koramangala, Bangalore https://www.smarted.in",
+      "projects": [
+        "Ethical hacking and penetration testing projects",
+        "Network security simulation projects",
+        "Real-world cybersecurity case studies",
+        "Vulnerability assessment projects"
+      ],
+      "skills_taught": [
+        "Ethical Hacking",
+        "Network Security",
+        "Linux Administration",
+        "Penetration Testing",
+        "Malware Analysis",
+        "Cloud Security"
+      ],
+      "tools_used": [
+        "Kali Linux",
+        "Wireshark",
+        "Nmap",
+        "Burp Suite",
+        "Metasploit",
+        "OWASP Zap",
+        "Splunk",
+        "Aircrack-ng"
+      ],
+      "curriculum": [
+        {
+          "module": "Cybersecurity Basics",
+          "topics": [
+            "Threats",
+            "Security Policies",
+            "Ethics"
+          ]
+        },
+        {
+          "module": "Networking & Linux",
+          "topics": [
+            "TCP/IP",
+            "Shell Scripting",
+            "Linux Commands"
+          ]
+        },
+        {
+          "module": "Web Security",
+          "topics": [
+            "XSS",
+            "SQL Injection",
+            "CSRF"
+          ]
+        },
+        {
+          "module": "Cryptography",
+          "topics": [
+            "Encryption",
+            "SSL/TLS",
+            "PKI"
+          ]
+        },
+        {
+          "module": "Ethical Hacking",
+          "topics": [
+            "Reconnaissance",
+            "Exploitation",
+            "Incident Response"
+          ]
+        }
+      ]
+    },
+    {
+      "status": "active",
+      "difficulty": "From scratch to advanced",
+      "prerequisites": [],
+      "target_students": "College students from any major",
+      "duration_months": 3,
+      "training_months": 2,
+      "internship_months": 1,
+      "language": "English",
+      "internship_included": true,
+      "certificate_included": true,
+      "lor_policy": "LOR is provided based on performance during the 3-month duration.",
+      "placement_assistance": true,
+      "placement_support_items": [
+        "Resume building session",
+        "Mock interview sessions"
+      ],
+      "course_url": null,
+      "slug": "data-science",
+      "title": "Data Science",
+      "category": "Data Science",
+      "short_description": "www.SmartEd.in Data Science @SmartEd Join Us Now SmartED is the ultimate destination for individuals seeking to excel in various domains such as product, growth, design, management, business, tech, and data. It serves as a hub where one can acquire knowledge and unleash their creative potential under the guidance of industry-leading experts. Whether your goal is to enhance your skills, expand your horizons, or drive innovation, SmartED provides the ideal environment for learning and creating alo",
+      "raw_brochure_text": "www.SmartEd.in Data Science @SmartEd Join Us Now SmartED is the ultimate destination for individuals seeking to excel in various domains such as product, growth, design, management, business, tech, and data. It serves as a hub where one can acquire knowledge and unleash their creative potential under the guidance of industry-leading experts. Whether your goal is to enhance your skills, expand your horizons, or drive innovation, SmartED provides the ideal environment for learning and creating alongside the best in the field. About Us The vision of SmartEd Innovations is to revolutionize education through the seamless integration of technology, Vision providing personalized and engaging learning experiences for students of all ages. By leveraging digital tools, virtual platforms, and data-driven insights. Mission We have helped millions of people worldwide unlock technical skills Our Vision & Mission Course Curriculum Basics of Python: syntax, variables, data types, functions, classes, exception handling Control structures: loops, conditionals Data structures: lists, tuples, dictionaries, sets 1. Project A simple calculator or a basic text-based game Dat a Science Introduction to Python Python for Data Analysis2. Libraries: NumPy, pandas Data cleaning and pre-processing Exploratory data analysis Visualization with Matplotlib, Seaborn Project Dat a Science Data Cleaning and Exploratory Analysis on a public dataset SQL for Data Science3. Introduction to SQL: querying databases, manipulating tables Joins, aggregations, and subqueries SQL for data preprocessing and data extraction Project Dat a Science Working with a real-world database and performing data analysis using SQL Statistics and Probability4. Descriptive statistics Probability distributions Hypothesis testing Statistical modeling Project Dat a Science Analyzing and interpreting statistical data Data Manipulation and Feature Engineering5. Advanced data manipulation with pandas Feature engineering techniques Handling missing data and outliers Dimensionality reduction Project Dat a Science Data manipulation and feature engineering on a real-world dataset Supervised Learning6. Supervised Learning: Regression and Classification Basic ML algorithms: Linear Regression (for regression), Logistic Regression, and Decision Trees (for classification) Metrics for model evaluation: Accuracy, Precision, Recall, F1 Score (for classification), Mean Absolute Error, Mean Squared Error, R2 Score (for regression) Project Dat a Science Predicting house prices using a public dataset like the Boston Housing Dataset (Regression), or Predicting if a tumor is malignant or benign using the Breast Cancer Wisconsin (Diagnostic) Data Set (Classification) More Machine Learning7. More ML algorithms: Random Forest, SVM, K-Nearest Neighbors Overfitting, Underfitting, Bias-Variance Tradeoff Regularization techniques Feature selection, dimensionality reduction Project Dat a Science Predicting customer churn for a telecom company Unsupervised Learning8. Clustering techniques: K-means, Hierarchical clustering, DBSCAN Association rules and Apriori Algorithm Principal Component Analysis Project Dat a Science Customer segmentation for a retail company Natural Language Processing (NLP)9. Text preprocessing: tokenization, stemming, lemmatization Text vectorization: Bag-of-Words, TF-IDF Sentiment analysis, text classification Project Dat a Science Sentiment analysis on movie reviews or another NLP task Time Series Analysis10. Time series data handling and visualization Stationarity, trend, and seasonality analysis ARIMA models, Exponential Smoothing Project Dat a Science Time series forecasting on real-world data Machine Learning Pipelines and Model Deployment11. Building end-to-end ML pipelines Model evaluation and hyperparameter tuning Model deployment using Flask or Django Project Dat a Science Developing a machine learning pipeline and deploying a model as a web service Advanced Topics in Machine Learning12. Ensemble methods: Random Forest, Gradient Boosting, XGBoost Neural networks: Deep learning architectures, CNN, RNN, LSTM Hyperparameter tuning with GridSearchCV and RandomizedSearchCV Project Applying advanced machine learning techniques on a challenging dataset Dat a Science Big Data Analytics13. Apache Hadoop: Distributed storage and processing Apache Spark: Distributed computing and data processing Distributed machine learning with Spark Project Dat a Science Analyzing large-scale data using Spark and implementing distributed machine learning algorithms Deep Learning and Computer Vision14. Advanced topics in deep learning: Generative Adversarial Networks (GANs), Variational Autoencoders (VAEs) Computer Vision techniques: Object detection, image segmentation, image synthesis Transfer learning and pre-trained models Project Dat a Science Implementing computer vision tasks using deep learning models Recommender Systems15. Collaborative filtering Content-based filtering Hybrid recommender systems Project Dat a Science Building a recommendation engine using real-world data Anomaly Detection and Fraud Detection16. Techniques for detecting anomalies in data Fraud detection using machine learning Project Dat a Science Developing an anomaly detection or fraud detection system Natural Language Processing (NLP) - Advanced17. Advanced text preprocessing techniques Word embeddings: Word2Vec, GloVe Sequence-to-sequence models Project Dat a Science Building advanced NLP models for text generation or machine translation Project Advanced forecasting models: ARIMA, SARIMA, Prophet, LSTM-based models Handling seasonality and trends Time Series Forecasting - Advanced18. Advanced time series forecasting on real-world data Dat a Science Project Basics of reinforcement learning: Markov Decision Processes (MDPs), Q-Learning Deep Q-Network (DQN) Policy Gradient methods Deep Reinforcement Learning19. Implementing deep reinforcement learning algorithms on a complex environment Dat a Science Project Cloud platforms for data science: AWS, Azure, GCP Scalable data processing with cloud-based services Deploying machine learning models in the cloud Data Science in the Cloud20. Deploying a machine learning model as a scalable web service using cloud-based services Dat a Science Our Alumni Work At - Contact Us +91 7892227891 info@smarted.in 1st floor, Oyo workflow, Opp to nexus mall, Koramangala, Bangalore https://www.smarted.in",
+      "projects": [
+        "Data analysis and visualization projects",
+        "Machine learning prediction systems",
+        "Business intelligence case studies",
+        "Industry-oriented analytics projects"
+      ],
+      "skills_taught": [
+        "Python",
+        "Data Analysis",
+        "Machine Learning",
+        "Deep Learning",
+        "NLP",
+        "Big Data Analytics",
+        "Time Series Forecasting"
+      ],
+      "tools_used": [
+        "Python",
+        "NumPy",
+        "Pandas",
+        "Scikit-Learn",
+        "Matplotlib",
+        "Seaborn",
+        "Spark",
+        "Hadoop",
+        "Flask",
+        "TensorFlow"
+      ],
+      "curriculum": [
+        {
+          "module": "Python & SQL",
+          "topics": [
+            "Python Basics",
+            "SQL Queries",
+            "Data Extraction"
+          ]
+        },
+        {
+          "module": "Data Analysis",
+          "topics": [
+            "EDA",
+            "Feature Engineering",
+            "Visualization"
+          ]
+        },
+        {
+          "module": "Machine Learning",
+          "topics": [
+            "Regression",
+            "Classification",
+            "Clustering"
+          ]
+        },
+        {
+          "module": "Deep Learning",
+          "topics": [
+            "CNN",
+            "RNN",
+            "GANs"
+          ]
+        },
+        {
+          "module": "Cloud & Big Data",
+          "topics": [
+            "AWS",
+            "Spark",
+            "Distributed ML"
+          ]
+        }
+      ]
+    },
+    {
+      "status": "active",
+      "difficulty": "From scratch to advanced",
+      "prerequisites": [],
+      "target_students": "College students from any major",
+      "duration_months": 3,
+      "training_months": 2,
+      "internship_months": 1,
+      "language": "English",
+      "internship_included": true,
+      "certificate_included": true,
+      "lor_policy": "LOR is provided based on performance during the 3-month duration.",
+      "placement_assistance": true,
+      "placement_support_items": [
+        "Resume building session",
+        "Mock interview sessions"
+      ],
+      "course_url": null,
+      "slug": "embedded-systems",
+      "title": "Embedded Systems",
+      "category": "IoT & Embedded",
+      "short_description": "@SmartEd www.SmartEd.in EMBEDDED SYSTEMS Join us now SmartED is the ultimate destination for individuals seeking to excel in various domains such as product, growth, design, management, business, tech, and data. It serves as a hub where one can acquire knowledge and unleash their creative potential under the guidance of industry-leading experts. Whether your goal is to enhance your skills, expand your horizons, or drive innovation, SmartED provides the ideal environment for learning and creating",
+      "raw_brochure_text": "@SmartEd www.SmartEd.in EMBEDDED SYSTEMS Join us now SmartED is the ultimate destination for individuals seeking to excel in various domains such as product, growth, design, management, business, tech, and data. It serves as a hub where one can acquire knowledge and unleash their creative potential under the guidance of industry-leading experts. Whether your goal is to enhance your skills, expand your horizons, or drive innovation, SmartED provides the ideal environment for learning and creating alongside the best in the field. About Us providing personalized and engaging learning experiences for students of all ages. By leveraging digital tools, virtual platforms, and data-driven insights. The vision of SmartEd Innovations is to revolutionize education through the seamless integration of technology, Vision Mission Our Vision & Mission We have helped millions of people worldwide unlock technical skills Course Curriculum Introduction to Microcontrollers Types of Microcontrollers Architecture of Microcontrollers Programming Microcontrollers Definition of Embedded Systems Characteristics of Embedded Systems Applications of Embedded Systems Components of Embedded Systems 2 1 Introduction to Embedded Systems Basics of Microcontrollers EMBEDDED SYSTEMS Assembly Language C Programming for Embedded Systems Programming Embedded Systems using Python System Design and Architecture Design Considerations for Embedded Systems Design Tools and Techniques for Embedded Systems Embedded System Design Programming Languages for Embedded Systems 4 3 EMBEDDED SYSTEMS Requirements Analysis Design Implementation Testing and Debugging Deployment Introduction to RTOS Architecture of RTOS Types of RTOS Advantages and Disadvantages of RTOS Programming RTOS Embedded Systems Development Process Real-Time Operating Systems (RTOS) 6 5 EMBEDDED SYSTEMS Interfacing with Analog and Digital Sensors Interfacing with Actuators and Motors Interfacing with Displays and User Interfaces Serial Communication Protocols (UART, SPI, I2C) Ethernet and TCP/IP Protocol Wireless Protocols (Bluetooth, Wi-Fi, ZigBee) Interfacing with Peripherals Communication Protocols for Embedded Systems7 8 EMBEDDED SYSTEMS Introduction to Embedded Linux Linux Kernel and Device Drivers Bootloaders and Root File Systems Building and Customizing Embedded Linux Systems Security Threats and Vulnerabilities in Embedded Systems Cryptography and Encryption Techniques Secure Boot and Firmware Updates IEmbedded Linux Embedded Systems Security9 10 EMBEDDED SYSTEMS Introduction to FPGAs FPGA Architecture and Design Programming FPGAs Applications of FPGAs in Embedded Systems Introduction to IoT IoT Architecture and Design Connecting Embedded Systems to the Internet Applications of IoT in Embedded Systems Internet of Things (IoT) and Embedded System FPGA Programming for Embedded Systems 12 11 EMBEDDED SYSTEMS Overview of Testing and Validation Types of Testing for Embedded Systems Debugging Techniques for Embedded Systems Testing Tools and Frameworks for Embedded Systems Introduction to Machine Learning Machine Learning Algorithms for Embedded Systems Applications of Machine Learning in Embedded Systems Embedded Systems Testing Machine Learning for Embedded Systems 14 13 EMBEDDED SYSTEMS Power Management and Optimization Real-Time Audio and Video Processing Robotics and Control Systems Automotive and Avionics Systems Medical Devices and Health Monitoring Systems Advanced Topics in Embedded Systems15 EMBEDDED SYSTEMS Our Alumni Work At - Contact Us +91 7892227891 info@smarted.in https://www.smarted.in 1st floor, Oyo workflow, Opp to nexus mall, Koramangala, Bangalore",
+      "projects": [
+        "Microcontroller and automation projects",
+        "Sensor integration systems",
+        "Embedded Linux implementation projects",
+        "Industry-oriented hardware-software integration"
+      ],
+      "skills_taught": [
+        "Microcontroller Programming",
+        "RTOS",
+        "Embedded Linux",
+        "IoT Integration"
+      ],
+      "tools_used": [
+        "Arduino",
+        "Raspberry Pi",
+        "UART",
+        "SPI",
+        "I2C",
+        "Embedded Linux"
+      ],
+      "curriculum": [
+        {
+          "module": "Embedded Basics",
+          "topics": [
+            "Microcontrollers",
+            "Embedded Architecture"
+          ]
+        },
+        {
+          "module": "Programming",
+          "topics": [
+            "C",
+            "Assembly",
+            "Python"
+          ]
+        },
+        {
+          "module": "RTOS",
+          "topics": [
+            "Scheduling",
+            "RTOS Architecture"
+          ]
+        },
+        {
+          "module": "Communication",
+          "topics": [
+            "UART",
+            "SPI",
+            "Bluetooth"
+          ]
+        },
+        {
+          "module": "Advanced Topics",
+          "topics": [
+            "FPGA",
+            "Machine Learning",
+            "IoT"
+          ]
+        }
+      ]
+    },
+    {
+      "status": "active",
+      "difficulty": "From scratch to advanced",
+      "prerequisites": [],
+      "target_students": "College students from any major",
+      "duration_months": 3,
+      "training_months": 2,
+      "internship_months": 1,
+      "language": "English",
+      "internship_included": true,
+      "certificate_included": true,
+      "lor_policy": "LOR is provided based on performance during the 3-month duration.",
+      "placement_assistance": true,
+      "placement_support_items": [
+        "Resume building session",
+        "Mock interview sessions"
+      ],
+      "course_url": null,
+      "slug": "finance",
+      "title": "Finance",
+      "category": "Finance",
+      "short_description": "@SmartEd www.SmartEd.in Finance Join Us Now SmartED is the ultimate destination for individuals seeking to excel in various domains such as product, growth, design, management, business, tech, and data. It serves as a hub where one can acquire knowledge and unleash their creative potential under the guidance of industry-leading experts. Whether your goal is to enhance your skills, expand your horizons, or drive innovation, SmartED provides the ideal environment for learning and creating alongsid",
+      "raw_brochure_text": "@SmartEd www.SmartEd.in Finance Join Us Now SmartED is the ultimate destination for individuals seeking to excel in various domains such as product, growth, design, management, business, tech, and data. It serves as a hub where one can acquire knowledge and unleash their creative potential under the guidance of industry-leading experts. Whether your goal is to enhance your skills, expand your horizons, or drive innovation, SmartED provides the ideal environment for learning and creating alongside the best in the field. About Us providing personalized and engaging learning experiences for students of all ages. By leveraging digital tools, virtual platforms, and data-driven insights. The vision of SmartEd Innovations is to revolutionize education through the seamless integration of technology, Vision Mission Our Vision & Mission We have helped millions of people worldwide unlock technical skills 01 Introduction to Finance Overview of Finance and Financial Management Role and Functions of Finance in Business Financial Markets in India Key Financial Concepts and Principles 02 Financial Statement Analysis 03 Corporate Finance Understanding Financial Statements Ratio Analysis and Interpretation Real-life Indian Company Case Studies and Exercises Indian Accounting Standards (Ind AS) Capital Budgeting and Investment Decisions Cost of Capital and Financing Structure Dividend Policy and Corporate Governance Mergers and Acquisitions in India Course Cirrculum 04 Banking and Financial Institutions in India Overview of Indian Banking System Details on PSU Banks, Private Banks, Cooperative Banks Reserve Bank of India (RBI) and Monetary Policy Banking Regulations and Compliance 05 Equity and Debt Markets Indian Stock Exchanges: BSE, NSE Bonds and Fixed Income Securities Mutual Funds and Portfolio Management SEBI Regulations and Investor Protection 06 Risk Management and Derivatives Financial Risk Assessment and Mitigation Introduction to Derivatives: Futures, Options Hedging Strategies and Risk Management Tools Commodity Markets in India Course Cirrculum 07 Taxation and Compliance Direct and Indirect Taxation in India Goods and Services Tax (GST) Tax Planning and Compliance Legal Aspects of Financial Transactions 08 International Finance 09 Personal Finance and Wealth Management Foreign Exchange Markets and Currency Risk International Trade Finance Cross-Border Investments and Regulations Impact of Global Economic Events on India Personal Budgeting and Financial Planning Investment Options in India: Stocks, Bonds, Real Estate Retirement Planning and Pension Funds Insurance and Risk Management Course Cirrculum 10 Financial Technology and Analytics 11 Microfinance and Financial Inclusion 12 Insurance Sector in India FinTech Innovations and Digital Payments in India Data Analytics and Financial Modeling Artificial Intelligence and Machine Learning in Finance Hands-on Financial Modeling and Valuation Projects Datasets of Indian Companies for Data Analysis Projects Overview of Microfinance in India MUDRA Loans, Startup, and MSME Financing Schemes Rural Banking and Agricultural Finance Social Impact and Sustainability Overview of Insurance Industry in India Life, General, and Health Insurance Insurance Regulations and Compliance Insurance Products and Distribution Channels Course Cirrculum 13 Startup and Venture Capital Financing in India 14 Real Estate and Infrastructure Finance 15 Ethics and Corporate Social Responsibility Indian Startup Ecosystem Venture Capital and Private Equity Financing Challenges and Opportunities for Startups in India Case Studies of Successful Indian Startups Real Estate Market in India Financing Infrastructure Projects Public-Private Partnerships (PPPs) Regulatory Framework and Challenges Ethical Considerations in Finance Corporate Social Responsibility (CSR) in India Major Accounting Scandals in India as Ethics Case Studies Governance and Transparency Course Cirrculum Course Cirrculum 16 Projects Major Minor Our Alumni Work At - Contact Us +91 7892227891 info@smarted.in https://www.smarted.in 1st floor, Oyo workflow, Opp to nexus mall, Koramangala, Bangalore",
+      "projects": [
+        "Financial analysis and forecasting projects",
+        "Investment and portfolio management case studies",
+        "Corporate finance analytical projects",
+        "Business and market evaluation projects"
+      ],
+      "skills_taught": [
+        "Financial Analysis",
+        "Investment Planning",
+        "Risk Management",
+        "Taxation",
+        "Corporate Finance",
+        "Financial Modeling"
+      ],
+      "tools_used": [
+        "Excel",
+        "Financial Modeling Tools",
+        "Stock Market Platforms",
+        "GST Systems"
+      ],
+      "curriculum": [
+        {
+          "module": "Finance Fundamentals",
+          "topics": [
+            "Financial Management",
+            "Markets",
+            "Accounting"
+          ]
+        },
+        {
+          "module": "Corporate Finance",
+          "topics": [
+            "Capital Budgeting",
+            "Dividend Policy",
+            "M&A"
+          ]
+        },
+        {
+          "module": "Banking & Markets",
+          "topics": [
+            "RBI",
+            "NSE",
+            "BSE",
+            "Mutual Funds"
+          ]
+        },
+        {
+          "module": "Risk & Taxation",
+          "topics": [
+            "Derivatives",
+            "GST",
+            "Compliance"
+          ]
+        },
+        {
+          "module": "FinTech",
+          "topics": [
+            "Digital Payments",
+            "AI in Finance",
+            "Analytics"
+          ]
+        }
+      ]
+    },
+    {
+      "status": "active",
+      "difficulty": "From scratch to advanced",
+      "prerequisites": [],
+      "target_students": "College students from any major",
+      "duration_months": 3,
+      "training_months": 2,
+      "internship_months": 1,
+      "language": "English",
+      "internship_included": true,
+      "certificate_included": true,
+      "lor_policy": "LOR is provided based on performance during the 3-month duration.",
+      "placement_assistance": true,
+      "placement_support_items": [
+        "Resume building session",
+        "Mock interview sessions"
+      ],
+      "course_url": null,
+      "slug": "genetics",
+      "title": "Genetics",
+      "category": "Biotechnology",
+      "short_description": "@SmartEd www.SmartEd.in Join Us Now GENETIC ENGINEERING SmartED is the ultimate destination for individuals seeking to excel in various domains such as product, growth, design, management, business, tech, and data. It serves as a hub where one can acquire knowledge and unleash their creative potential under the guidance of industry-leading experts. Whether your goal is to enhance your skills, expand your horizons, or drive innovation, SmartED provides the ideal environment for learning and creat",
+      "raw_brochure_text": "@SmartEd www.SmartEd.in Join Us Now GENETIC ENGINEERING SmartED is the ultimate destination for individuals seeking to excel in various domains such as product, growth, design, management, business, tech, and data. It serves as a hub where one can acquire knowledge and unleash their creative potential under the guidance of industry-leading experts. Whether your goal is to enhance your skills, expand your horizons, or drive innovation, SmartED provides the ideal environment for learning and creating alongside the best in the field. About Us providing personalized and engaging learning experiences for students of all ages. By leveraging digital tools, virtual platforms, and data-driven insights. The vision of SmartEd Innovations is to revolutionize education through the seamless integration of technology, Vision Mission Our Vision & Mission We have helped millions of people worldwide unlock technical skills Course Curriculum GENETIC ENGINEERING Understanding DNA, Genes, and Chromosomes Mendelian Genetics Basic Genetics Molecular Genetics2 1 DNA Replication, Transcription, and Translation Genetic Variation Restriction Enzymes, DNA Ligase, PCR Gel Electrophoresis Overview of Genetic Engineering Scope and Applications of Genetic Engineering 4 3 Tools and Techniques of Genetic Engineering Introduction to Genetic Engineering GENETIC ENGINEERING Transgenic Plants and Animals CRISPR in Agriculture Cloning Vectors Transformation and Transfection Agricultural Biotechnology 5 Cloning Vectors and Transformation 6 GENETIC ENGINEERING Medical Biotechnology Gene Therapy and Molecular Medicine Pharmacogenomics Production of Enzymes, Biofuels Bioremediation and Biocontrol Industrial and Environmental Biotechnology 7 8 GENETIC ENGINEERING Genome Editing Tools like CRISPR-Cas9 Synthetic Biology and Bioinformatics Virtual Lab Safety and Basic Techniques (0.5 hour): Utilize virtual lab platforms like Labster or Learn Genetics. Virtual Exercises on Genetic Engineering Techniques (1.5 hours): Exercises on DNA extraction, PCR, gel electrophoresis, and bacterial transformation using virtual platforms. Virtual Laboratory Sessions Advanced Techniques and Future Trends 10 9 GENETIC ENGINEERING Our Alumni Work At - Contact Us +91 7892227891 info@smarted.in https://www.smarted.in 1st floor, Oyo workflow, Opp to nexus mall, Koramangala, Bangalore",
+      "projects": [
+        "Genetic data analysis projects",
+        "DNA and molecular biology case studies",
+        "Research-oriented genomics workflows",
+        "Biotechnology analytical projects"
+      ],
+      "skills_taught": [
+        "Genetics",
+        "DNA Analysis",
+        "Biotechnology",
+        "Molecular Biology",
+        "Genomic Data Interpretation"
+      ],
+      "tools_used": [
+        "BLAST",
+        "Genome Databases",
+        "Bioinformatics Tools"
+      ],
+      "curriculum": [
+        {
+          "module": "Genetics Basics",
+          "topics": [
+            "DNA",
+            "RNA",
+            "Genes"
+          ]
+        },
+        {
+          "module": "Molecular Biology",
+          "topics": [
+            "PCR",
+            "Sequencing",
+            "Mutations"
+          ]
+        },
+        {
+          "module": "Genomics",
+          "topics": [
+            "Genome Mapping",
+            "Analysis"
+          ]
+        },
+        {
+          "module": "Biotechnology",
+          "topics": [
+            "Applications",
+            "Research"
+          ]
+        },
+        {
+          "module": "Data Interpretation",
+          "topics": [
+            "Biological Data",
+            "Visualization"
+          ]
+        }
+      ]
+    },
+    {
+      "status": "active",
+      "difficulty": "From scratch to advanced",
+      "prerequisites": [],
+      "target_students": "College students from any major",
+      "duration_months": 3,
+      "training_months": 2,
+      "internship_months": 1,
+      "language": "English",
+      "internship_included": true,
+      "certificate_included": true,
+      "lor_policy": "LOR is provided based on performance during the 3-month duration.",
+      "placement_assistance": true,
+      "placement_support_items": [
+        "Resume building session",
+        "Mock interview sessions"
+      ],
+      "course_url": null,
+      "slug": "human-resources",
+      "title": "Human Resources",
+      "category": "Management",
+      "short_description": "@SmartEd www.SmartEd.in H U M A N RESOURCES Join Us Now SmartED is the ultimate destination for individuals seeking to excel in various domains such as product, growth, design, management, business, tech, and data. It serves as a hub where one can acquire knowledge and unleash their creative potential under the guidance of industry-leading experts. Whether your goal is to enhance your skills, expand your horizons, or drive innovation, SmartED provides the ideal environment for learning and creat",
+      "raw_brochure_text": "@SmartEd www.SmartEd.in H U M A N RESOURCES Join Us Now SmartED is the ultimate destination for individuals seeking to excel in various domains such as product, growth, design, management, business, tech, and data. It serves as a hub where one can acquire knowledge and unleash their creative potential under the guidance of industry-leading experts. Whether your goal is to enhance your skills, expand your horizons, or drive innovation, SmartED provides the ideal environment for learning and creating alongside the best in the field. About Us providing personalized and engaging learning experiences for students of all ages. By leveraging digital tools, virtual platforms, and data-driven insights. The vision of SmartEd Innovations is to revolutionize education through the seamless integration of technology, Vision Mission Our Vision & Mission We have helped millions of people worldwide unlock technical skills 01 Introduction to Human Resources Management Overview of HRM Role and Functions of HR Evolution and Trends in HR Strategic HRM and Alignment with Business Goals 02 Recruitment and Selection 03 Training and Development Job Analysis and Design Recruitment Strategies and Sources Selection Process and Interviewing Techniques Onboarding and Induction Programs Needs Assessment and Gap Analysis Designing and Implementing Training Programs Employee Development and Career Planning Evaluating Training Effectiveness Course Cirrculum 04 Performance Management Performance Appraisal Methods Goal Setting and Monitoring Feedback and Coaching Performance Improvement Plans 05 Compensation and Benefits Salary Structure and Payroll Management Incentives and Bonus Schemes Employee Benefits and Perks Compensation Compliance and Regulations 06 Employee Relations and Engagement Employee Communication and Feedback Channels Conflict Resolution and Mediation Employee Engagement Strategies Building a Positive Work Culture Course Cirrculum 07 Labor Laws and Compliance (India Specific) Overview of Indian Labor Laws Compliance with Statutory Requirements Employee Rights and Employer Responsibilities Handling Legal Disputes and Grievances 08 Diversity and Inclusion 09 Health, Safety, and Well-being Understanding Diversity in the Workplace Promoting Inclusion and Equal Opportunities Managing Cross-Cultural Teams Anti-Discrimination Policies and Practices Occupational Health and Safety Standards Workplace Safety Policies and Procedures Employee Wellness Programs Mental Health and Stress Management Course Cirrculum 10 Talent Management 11 HR Technology and Tools 12 Ethics and Social Responsibility Talent Acquisition and Retention Strategies Succession Planning and Leadership Development Talent Analytics and Metrics Building a Talent Pipeline HR Information Systems (HRIS) Automation and AI in HR Data Analytics and Reporting Cybersecurity and Data Privacy in HR Ethical Considerations in HR Corporate Social Responsibility (CSR) Sustainability and Environmental Considerations Community Engagement and Philanthropy Course Cirrculum Course Cirrculum 13 Global HRM and Cross- Border Challenges 15 Projects Managing International Assignments Cross-Border Mergers and Acquisitions Cultural Intelligence and Global Team Management Legal and Regulatory Considerations in Global HR Major: Minor : Our Alumni Work At - Contact Us +91 7892227891 info@smarted.in https://www.smarted.in 1st floor, Oyo workflow, Opp to nexus mall, Koramangala, Bangalore",
+      "projects": [
+        "Recruitment and employee management projects",
+        "HR analytics and reporting systems",
+        "Corporate HR workflow case studies",
+        "Organizational performance analysis projects"
+      ],
+      "skills_taught": [
+        "Recruitment",
+        "Payroll Management",
+        "Employee Relations",
+        "HR Analytics",
+        "Performance Management"
+      ],
+      "tools_used": [
+        "HRMS",
+        "LinkedIn",
+        "Excel",
+        "Payroll Systems"
+      ],
+      "curriculum": [
+        {
+          "module": "HR Fundamentals",
+          "topics": [
+            "HR Roles",
+            "Policies",
+            "Recruitment"
+          ]
+        },
+        {
+          "module": "Talent Management",
+          "topics": [
+            "Onboarding",
+            "Training",
+            "Performance"
+          ]
+        },
+        {
+          "module": "Payroll & Compliance",
+          "topics": [
+            "Payroll",
+            "Labor Laws",
+            "Attendance"
+          ]
+        },
+        {
+          "module": "HR Analytics",
+          "topics": [
+            "Data Analysis",
+            "KPIs",
+            "Reporting"
+          ]
+        },
+        {
+          "module": "Corporate HR",
+          "topics": [
+            "Employee Engagement",
+            "Conflict Management"
+          ]
+        }
+      ]
+    },
+    {
+      "status": "active",
+      "difficulty": "From scratch to advanced",
+      "prerequisites": [],
+      "target_students": "College students from any major",
+      "duration_months": 3,
+      "training_months": 2,
+      "internship_months": 1,
+      "language": "English",
+      "internship_included": true,
+      "certificate_included": true,
+      "lor_policy": "LOR is provided based on performance during the 3-month duration.",
+      "placement_assistance": true,
+      "placement_support_items": [
+        "Resume building session",
+        "Mock interview sessions"
+      ],
+      "course_url": null,
+      "slug": "machine-learning",
+      "title": "Machine Learning",
+      "category": "Machine Learning",
+      "short_description": "www.SmartEd.in Machine Learning @SmartEd Join Us Now SmartED is the ultimate destination for individuals seeking to excel in various domains such as product, growth, design, management, business, tech, and data. It serves as a hub where one can acquire knowledge and unleash their creative potential under the guidance of industry-leading experts. Whether your goal is to enhance your skills, expand your horizons, or drive innovation, SmartED provides the ideal environment for learning and creating",
+      "raw_brochure_text": "www.SmartEd.in Machine Learning @SmartEd Join Us Now SmartED is the ultimate destination for individuals seeking to excel in various domains such as product, growth, design, management, business, tech, and data. It serves as a hub where one can acquire knowledge and unleash their creative potential under the guidance of industry-leading experts. Whether your goal is to enhance your skills, expand your horizons, or drive innovation, SmartED provides the ideal environment for learning and creating alongside the best in the field. About Us The vision of SmartEd Innovations is to revolutionize education through the seamless integration of technology, Vision providing personalized and engaging learning experiences for students of all ages. By leveraging digital tools, virtual platforms, and data-driven insights. Mission We have helped millions of people worldwide unlock technical skills Our Vision & Mission Course Curriculum Basics of Python: syntax, variables, data types, functions classes, exception handling Control structures: loops, conditionals Data structures: lists, tuples, dictionaries, sets Introduction to Python1. Project A simple calculator or a basic text-based game Machine Learning Course Curriculum Libraries: NumPy, pandas Data cleaning and pre-processing Exploratory data analysis Visualization with Matplotlib, Seaborn Python for Data Analysis2. Project Data Cleaning and Exploratory Analysis on a public dataset Machine Learning Course Curriculum Basics of machine learning Types of machine learning: supervised, unsupervised, semi-supervised, reinforcement Introduction to Scikit-Learn Train/Test split, cross-validation Introduction to Machine Learning3 Project Exploratory Data Analysis and Preprocessing on a dataset for future Machine Learning tasks Machine Learning Supervised Learning4. Supervised Learning: Regression and Classification Basic ML algorithms: Linear Regression (for regression), Logistic Regression, and Decision Trees (for classification) Metrics for model evaluation: Accuracy, Precision, Recall, F1 Score (for classification), Mean Absolute Error, Mean Squared Error, R2 Score (for regression) Project Machine Learning Predicting house prices using a public dataset like the Boston Housing Dataset (Regression), or Predicting if a tumor is malignant or benign using the Breast Cancer Wisconsin (Diagnostic) Data Set (Classification) Intermediate Machine Learning5. More ML algorithms: Random Forest, SVM, K-Nearest Neighbors Overfitting, Underfitting, Bias-Variance Tradeoff Regularization techniques Feature selection, dimensionality reduction Project Machine Learning Predicting customer churn for a telecom company Course Curriculum Clustering techniques: K-means, Hierarchical clustering, DBSCAN Association rules and Apriori Algorithm Principal Component Analysis Unsupervised Learning6 Project Customer segmentation for a retail company Machine Learning Course Curriculum Basics of neural networks: architecture, activation functions, forward and backpropagation Introduction to TensorFlow and Keras Building a basic neural network Introduction to Neural Networks and Deep Learning7 Project Handwritten digits recognition using MNIST dataset Machine Learning Convolutional Neural Networks (CNNs)8. Basics of CNNs: Convolutional layer, pooling layer, fully connected layer Image classification, object detection Project Machine Learning Building a facial recognition system Natural Language Processing (NLP)9. Basics of NLP: tokenization, stemming, lemmatization, stop words Vectorization techniques: Bag of Words, TF-IDF Introduction to word embeddings Sentiment Analysis Project Machine Learning Sentiment analysis on movie reviews Course Curriculum Basics of RNNs and LSTMs Sequence prediction, time series analysis Recurrent Neural Networks (RNNs) and Long Short Term Memory (LSTM) 10 Project Stock price prediction Machine Learning Basics of reinforcement learning: agents, environments, states, actions, rewards Q-Learning, Deep Q-Learning Reinforcement Learning11 Project Training an agent to play a simple game Machine Learning Bias and Fairness Privacy and Security Interpretability and Explainability Ethical Considerations in Machine Learning12 Project Analyzing bias in a machine learning model Machine Learning Course Curriculum Introduction to key trends like AutoML, explainable AI (XAI), federated learning Transfer Learning and Multi-task Learning Overview of popular machine learning libraries and tools Advanced Topics and Current Trends13 Project Literature review on a current trend in machine learning Machine Learning Advanced Computer Vision II14 Deep Learning for Object Detection: R-CNN Fast R-CNN, Faster R-CNN, SSD, YOLO Semantic and Instance Segmentation: U-Net, Mask R-CNN Project Artificial Intelligence Predicting customer churn for a telecom company Project Natural Language Processing15 Basics of NLP: tokenization, stemming, lemmatization, stop words Vectorization techniques: Bag of Words, TF-IDF Introduction to word embeddings Sentiment Analysis Artificial Intelligence Sentiment analysis on movie reviews Course Curriculum Project Introduction to robotics Sensors and actuators Robot localization and navigation Robotics and Perception16 Design a robot navigation strategy for a simple maze problem Artificial Intelligence Course Curriculum Project Distributed problem-solving Game Theory basics Cooperative and competitive multi-agent systems Multi-agent Systems17 Design a simple cooperative multi-agent system Artificial Intelligence Course Curriculum Project Overview of cloud-based AI services (AWS, Google Cloud, Microsoft Azure) Deploying AI models: understanding the needs for deployment, strategies for deployment AI project lifecycle: problem definition, data acquisition, modeling, deployment, monitoring AI in Practice18 Deployment of a machine learning model as a web service Artificial Intelligence Our Alumni Work At - Contact Us +91 7892227891 info@smarted.in 1st floor, Oyo workflow, Opp to nexus mall, Koramangala, Bangalore https://www.smarted.in",
+      "projects": [
+        "Predictive analytics and ML model projects",
+        "Supervised and unsupervised learning systems",
+        "Deep learning implementation projects",
+        "Real-world AI model deployment projects"
+      ],
+      "skills_taught": [
+        "Machine Learning",
+        "Data Preprocessing",
+        "Model Evaluation",
+        "Deep Learning"
+      ],
+      "tools_used": [
+        "Python",
+        "Scikit-Learn",
+        "TensorFlow",
+        "Pandas",
+        "NumPy"
+      ],
+      "curriculum": [
+        {
+          "module": "ML Foundations",
+          "topics": [
+            "Regression",
+            "Classification"
+          ]
+        },
+        {
+          "module": "Data Processing",
+          "topics": [
+            "Cleaning",
+            "Feature Engineering"
+          ]
+        },
+        {
+          "module": "Advanced ML",
+          "topics": [
+            "SVM",
+            "Random Forest",
+            "Clustering"
+          ]
+        },
+        {
+          "module": "Deep Learning",
+          "topics": [
+            "Neural Networks",
+            "TensorFlow"
+          ]
+        },
+        {
+          "module": "Deployment",
+          "topics": [
+            "Model Serving",
+            "Evaluation"
+          ]
+        }
+      ]
+    },
+    {
+      "status": "active",
+      "difficulty": "From scratch to advanced",
+      "prerequisites": [],
+      "target_students": "College students from any major",
+      "duration_months": 3,
+      "training_months": 2,
+      "internship_months": 1,
+      "language": "English",
+      "internship_included": true,
+      "certificate_included": true,
+      "lor_policy": "LOR is provided based on performance during the 3-month duration.",
+      "placement_assistance": true,
+      "placement_support_items": [
+        "Resume building session",
+        "Mock interview sessions"
+      ],
+      "course_url": null,
+      "slug": "nano-technology",
+      "title": "Nano Technology",
+      "category": "Nanotechnology",
+      "short_description": "@SmartEd www.SmartEd.in NANOTECHNOLOGY Join Us Now SmartED is the ultimate destination for individuals seeking to excel in various domains such as product, growth, design, management, business, tech, and data. It serves as a hub where one can acquire knowledge and unleash their creative potential under the guidance of industry-leading experts. Whether your goal is to enhance your skills, expand your horizons, or drive innovation, SmartED provides the ideal environment for learning and creating a",
+      "raw_brochure_text": "@SmartEd www.SmartEd.in NANOTECHNOLOGY Join Us Now SmartED is the ultimate destination for individuals seeking to excel in various domains such as product, growth, design, management, business, tech, and data. It serves as a hub where one can acquire knowledge and unleash their creative potential under the guidance of industry-leading experts. Whether your goal is to enhance your skills, expand your horizons, or drive innovation, SmartED provides the ideal environment for learning and creating alongside the best in the field. About Us providing personalized and engaging learning experiences for students of all ages. By leveraging digital tools, virtual platforms, and data-driven insights. The vision of SmartEd Innovations is to revolutionize education through the seamless integration of technology, Vision Mission Our Vision & Mission We have helped millions of people worldwide unlock technical skills Course Curriculum NANOTECHNOLOGY Introduction to Nanoscience and NanotechnologyFundamentals of nanotechnology. History of nanoparticles, Size Matters, etc.. CHAPTER 11 NANOTECHNOLOGY Solid State Physics basicsCrystallography, Scattering Experiments, Electron Waves in Crystals, Superconductivity,Magnetism, etc., CHAPTER 22 Advanced Tools for Nanoscience CHAPTER 3 3 NANOTECHNOLOGY Techniques The ability to measure, image and characterize objects on the nanoscale is fundamental to all aspects of your training and research. This module will cover concepts in Light and Electron Microscopy, Scanning Probe Microscopy, Optical Spectroscopy and dittraction-based techniques CHAPTER 44 NANOTECHNOLOGY CHAPTER 5 5 NANOTECHNOLOGY This module willi cover the fundamental aspects of nanomaterials. Properties of materials on the nanoscale are inherently linkedtotheir size and organization and you will learn about how size, surface area and forces on the nanoscale can give rise to a rich variety of ditferent materials. 6. This module also will allow you to investigate the factors that affect the assembly of nanoscale templates and precursors and the formation of mesoporous materials, You wil develop awareness of a range of mesoporous materials, their properties and their uses and applications. CHAPTER 66 NANOTECHNOLOGY Nano biomaterials is a multidisciplinary scientific area which, as the nome implies, draws on Nanoscience, Biology and Materials Science. it is a rapidly growing field of research which is generating intensive interest from industry; applications range from biomedical implant surfaces and materials, tissue engineering. drug and gene delivery and encapsulation.Areas covered in this course will include the principles of self-assembly in biology: how we con useinspiration from the natural world to design and build nanoscale materials, and real-life applications at the interface between nanotechnology and clinical applications CHAPTER 7 7 NANOTECHNOLOGY Nano biomaterials is a multidisciplinary scientific area which, as the name implies, draws on Nanoscience, Biology and Materials Science.It is a rapidly growing field of research which is generating intensive interest from industry; applications range from biomedical implant surfaces and materials, tissue engineering, drug and gene delivery and encapsulation. Areas covered in this course will include the principles of self-assembly in biology; how we can use inspiration from the natural world to design and build nanoscale materials, and real-life applications at the interface between nanotechnology and clinical applications. CHAPTER 88 NANOTECHNOLOGY Nonotoxicology is concerned with the toxicity of nanoscale materiale and objects. Nonescale materials have unique properties becouse of their size; their ability to cross cellular and tissue barriers; their surface roughness, and their surfoce area/volume ratio, all of which lead to significantly higher chemical and biological activity. This course will cover: (i) how nanoparticles enter the body CHAPTER 99 NANOTECHNOLOGY Micro/Nano electromechanical Systems - Introduction CHAPTER 1010 NANOTECHNOLOGY Once material properties are understood and we have ways of characterizing these materials, how we use and process what we make is critical if we are to truly exploit the functionality of od ects on the nanoscale. This module will discuss the engineering CHAPTER 1111 NANOTECHNOLOGY Devices Physics This module will discuss the engineering aspects of semiconductor nanomaterials and provide background into device fabrication CHAPTER 1212 NANOTECHNOLOGY CHAPTER 1313 Nano - Optics: Theory & Practice introduction Cryogenics, Superposition,Quantum Engnglement, quantum interference. CHAPTER 1414 NANOTECHNOLOGY Our Alumni Work At - Contact Us +91 7892227891 info@smarted.in https://www.smarted.in 1st floor, Oyo workflow, Opp to nexus mall, Koramangala, Bangalore",
+      "projects": [
+        "Nanomaterial research projects",
+        "Nano-scale simulation and analysis projects",
+        "Material characterization workflows",
+        "Applied nanotechnology case studies"
+      ],
+      "skills_taught": [
+        "Nanomaterials",
+        "Nano Fabrication",
+        "Microscopy",
+        "Material Characterization"
+      ],
+      "tools_used": [
+        "SEM",
+        "TEM",
+        "Nanotechnology Simulation Tools"
+      ],
+      "curriculum": [
+        {
+          "module": "Nanotechnology Basics",
+          "topics": [
+            "Nanomaterials",
+            "Applications"
+          ]
+        },
+        {
+          "module": "Fabrication",
+          "topics": [
+            "Nano Manufacturing",
+            "Processes"
+          ]
+        },
+        {
+          "module": "Characterization",
+          "topics": [
+            "Microscopy",
+            "Testing"
+          ]
+        },
+        {
+          "module": "Applications",
+          "topics": [
+            "Medicine",
+            "Electronics"
+          ]
+        },
+        {
+          "module": "Research",
+          "topics": [
+            "Innovation",
+            "Future Trends"
+          ]
+        }
+      ]
+    },
+    {
+      "status": "active",
+      "difficulty": "From scratch to advanced",
+      "prerequisites": [],
+      "target_students": "College students from any major",
+      "duration_months": 3,
+      "training_months": 2,
+      "internship_months": 1,
+      "language": "English",
+      "internship_included": true,
+      "certificate_included": true,
+      "lor_policy": "LOR is provided based on performance during the 3-month duration.",
+      "placement_assistance": true,
+      "placement_support_items": [
+        "Resume building session",
+        "Mock interview sessions"
+      ],
+      "course_url": null,
+      "slug": "stock-market-trading",
+      "title": "Stock Market Trading",
+      "category": "Finance",
+      "short_description": "A comprehensive stock market training program covering trading fundamentals, technical analysis, derivatives, risk management, and trader psychology using platforms like TradingView, Zerodha, Upstox, and Fyers.",
+      "raw_brochure_text": "Stock Market Trading Industrial Training Program. Module 1: Introduction to Stock Market, Trends and Trend Analysis, Valuation and Returns. Module 2: Trading strategies, Market Terms, Market Analysis, Price and Price Action. Module 3: Candlestick Patterns, Support and Resistance, Price Patterns, Volume Analysis. Module 4: Trading Tools and Indicators, TradingView, Fyers, Upstox, Zerodha, Order Placement, Fibonacci. Module 5: Ratio Analysis, Derivatives 1, 2, 3. Module 6: Strategy Building, Multi Time-Frame Analysis. Module 7: Risk Management, Traders Psychology, Alternate Investment.",
+      "skills_taught": [
+        "Stock Market Fundamentals",
+        "Technical Analysis",
+        "Fundamental Analysis",
+        "Candlestick Pattern Reading",
+        "Derivatives Trading",
+        "Risk Management",
+        "Trading Strategy Building",
+        "Multi Time-Frame Analysis",
+        "Fibonacci Analysis",
+        "Ratio Analysis",
+        "Trader Psychology"
+      ],
+      "tools_used": [
+        "TradingView",
+        "Zerodha",
+        "Upstox",
+        "Fyers"
+      ],
+      "projects": [
+        "Live trading strategy development and backtesting",
+        "Portfolio building using real market data",
+        "Derivatives analysis project"
+      ],
+      "curriculum": [
+        {
+          "module": "Module 1: Introduction to Stock Market",
+          "topics": [
+            "Introduction to Stock Market",
+            "Trends and Trend Analysis",
+            "Valuation and Returns"
+          ]
+        },
+        {
+          "module": "Module 2: Trading Basics",
+          "topics": [
+            "Trading strategies and risk management",
+            "Market Terms and financial instruments",
+            "Market Analysis (technical and fundamental)",
+            "Price and Price Action"
+          ]
+        },
+        {
+          "module": "Module 3: Technical Analysis",
+          "topics": [
+            "Candlestick Patterns",
+            "Support and Resistance levels",
+            "Price Patterns (head and shoulders, triangles, flags)",
+            "Volume Analysis"
+          ]
+        },
+        {
+          "module": "Module 4: Trading Tools and Platforms",
+          "topics": [
+            "Trading Tools and Indicators (Moving Averages, RSI, MACD)",
+            "Charting Platform - TradingView",
+            "Trading Platforms - Fyers, Upstox, Zerodha",
+            "Order Placement (market, limit, stop-loss orders)",
+            "Fibonacci retracement and extension"
+          ]
+        },
+        {
+          "module": "Module 5: Derivatives",
+          "topics": [
+            "Ratio Analysis",
+            "Derivatives basics - options and futures",
+            "Derivative strategies - hedging and speculation",
+            "Advanced derivative concepts and options pricing"
+          ]
+        },
+        {
+          "module": "Module 6: Strategy Building",
+          "topics": [
+            "Strategy Building and backtesting",
+            "Multi Time-Frame Analysis",
+            "Strategy 1 implementation",
+            "Strategy 2 implementation"
+          ]
+        },
+        {
+          "module": "Module 7: Risk Management and Psychology",
+          "topics": [
+            "Risk Management and position sizing",
+            "Trader Psychology and discipline",
+            "Alternate Investment options"
+          ]
+        }
+      ]
+    },
+    {
+      "status": "active",
+      "difficulty": "From scratch to advanced",
+      "prerequisites": [],
+      "target_students": "College students from any major",
+      "duration_months": 3,
+      "training_months": 2,
+      "internship_months": 1,
+      "language": "English",
+      "internship_included": true,
+      "certificate_included": true,
+      "lor_policy": "LOR is provided based on performance during the 3-month duration.",
+      "placement_assistance": true,
+      "placement_support_items": [
+        "Resume building session",
+        "Mock interview sessions"
+      ],
+      "course_url": null,
+      "slug": "vlsi-design",
+      "title": "VLSI Design",
+      "category": "Electronics & Hardware",
+      "short_description": "A complete VLSI design program covering semiconductor devices, digital logic, CMOS design, ASIC and FPGA design flows, physical design, verification and testing, and advanced topics including SoC and quantum computing.",
+      "raw_brochure_text": "VLSI Design Industrial Training Program. Covers Introduction to VLSI, Semiconductor Devices, Digital Logic Design, CMOS Logic Design, VLSI Design Methodologies, Advanced CMOS Logic Design, Physical Design, ASIC Design Flow, Verification and Testing, FPGA Design, Analog Circuit Design, Design for Manufacturability, Advanced Topics in VLSI including SoC and quantum computing.",
+      "skills_taught": [
+        "VLSI Design Fundamentals",
+        "Semiconductor Device Physics",
+        "Digital Logic Design",
+        "CMOS Circuit Design",
+        "RTL Coding",
+        "ASIC Design Flow",
+        "FPGA Programming",
+        "Physical Design",
+        "Verification and Testing",
+        "Analog Circuit Design",
+        "System-on-Chip (SoC) Design",
+        "Low-Power Design Techniques"
+      ],
+      "tools_used": [
+        "FPGA",
+        "HDL (Verilog/VHDL)",
+        "Simulation Tools",
+        "Layout Design Tools"
+      ],
+      "projects": [
+        "Design and Implementation of a Combinational Circuit",
+        "Design and Simulation of a CMOS Inverter",
+        "Design and Simulation of a Digital System using FPGA",
+        "VLSI Chip Design and Fabrication (Major Project)"
+      ],
+      "curriculum": [
+        {
+          "module": "Module 1: Introduction to VLSI",
+          "topics": [
+            "Definition of VLSI",
+            "Brief history of VLSI",
+            "Applications of VLSI",
+            "Advantages of VLSI"
+          ]
+        },
+        {
+          "module": "Module 2: Semiconductor Devices",
+          "topics": [
+            "Introduction to semiconductors",
+            "Intrinsic and extrinsic semiconductors",
+            "PN junctions",
+            "MOS Capacitors",
+            "MOS Transistors"
+          ]
+        },
+        {
+          "module": "Module 3: Digital Logic Design",
+          "topics": [
+            "Boolean Algebra",
+            "Logic Gates and Combinational Circuits",
+            "Sequential Circuits",
+            "Flip-Flops and Latches",
+            "Counters and Registers"
+          ]
+        },
+        {
+          "module": "Module 4: CMOS Logic Design",
+          "topics": [
+            "CMOS Transistor Operation",
+            "CMOS Logic Gates and Circuits",
+            "CMOS Timing Diagrams"
+          ]
+        },
+        {
+          "module": "Module 5: VLSI Design Methodologies",
+          "topics": [
+            "Overview of VLSI design process",
+            "Design specifications and requirements",
+            "Conceptual design and RTL coding",
+            "Design verification and testing",
+            "Layout Design",
+            "Design Synthesis"
+          ]
+        },
+        {
+          "module": "Module 6: Advanced CMOS Logic Design",
+          "topics": [
+            "Timing Issues in Digital Circuits",
+            "Power Consumption in CMOS Circuits",
+            "Design for Testability (DFT)",
+            "Low-Power Design Techniques"
+          ]
+        },
+        {
+          "module": "Module 7: Physical Design",
+          "topics": [
+            "Overview of Physical Design",
+            "Floor planning and Placement",
+            "Routing and Layout",
+            "Power Distribution Networks"
+          ]
+        },
+        {
+          "module": "Module 8: ASIC Design Flow",
+          "topics": [
+            "Introduction to ASIC Design",
+            "ASIC Design Flow and Methodologies",
+            "Front-end Design",
+            "Back-end Design"
+          ]
+        },
+        {
+          "module": "Module 9: Verification and Testing",
+          "topics": [
+            "Introduction to Verification and Testing",
+            "Simulation and Emulation",
+            "Formal Verification",
+            "Test Pattern Generation",
+            "Post-Silicon Validation"
+          ]
+        },
+        {
+          "module": "Module 10: FPGA Design",
+          "topics": [
+            "Introduction to FPGAs",
+            "FPGA Architecture and Configuration",
+            "HDL Programming for FPGAs",
+            "Design Tools for FPGAs"
+          ]
+        },
+        {
+          "module": "Module 11: Analog Circuit Design",
+          "topics": [
+            "Introduction to Analog Circuit Design",
+            "Op-Amp Circuits",
+            "Filters and Amplifiers",
+            "Data Converter Circuits"
+          ]
+        },
+        {
+          "module": "Module 12: Design for Manufacturability",
+          "topics": [
+            "Overview of DFM",
+            "Yield and Reliability Issues",
+            "Layout Optimization for Yield Enhancement",
+            "Fault Modelling and Analysis"
+          ]
+        },
+        {
+          "module": "Module 13: Advanced Topics in VLSI",
+          "topics": [
+            "System-on-Chip (SoC) Design",
+            "Intellectual Property (IP) Cores",
+            "Nanometre Scale CMOS Design",
+            "Emerging Technologies (Quantum Computing, Neuromorphic Computing)"
+          ]
+        }
+      ]
+    },
+    {
+      "status": "active",
+      "difficulty": "From scratch to advanced",
+      "prerequisites": [],
+      "target_students": "College students from any major",
+      "duration_months": 3,
+      "training_months": 2,
+      "internship_months": 1,
+      "language": "English",
+      "internship_included": true,
+      "certificate_included": true,
+      "lor_policy": "LOR is provided based on performance during the 3-month duration.",
+      "placement_assistance": true,
+      "placement_support_items": [
+        "Resume building session",
+        "Mock interview sessions"
+      ],
+      "course_url": null,
+      "slug": "business-analytics",
+      "title": "Business Analytics",
+      "category": "Business & Data",
+      "short_description": "A complete Business Analytics program covering data collection, EDA, statistical analysis, predictive modeling, machine learning, big data, text analytics, data visualization, and decision support systems using Tableau and Power BI.",
+      "raw_brochure_text": "Business Analytics Industrial Training Program. Covers Introduction to Business Analytics, Data Collection and Preprocessing, Exploratory Data Analysis, Statistical Analysis, Predictive Modeling, Machine Learning, Big Data with Hadoop and Spark, Text and Sentiment Analysis, Optimization and Simulation, Data Visualization with Tableau and Power BI, Decision Making and DSS, Analytics in Business Functions, Ethics and Privacy, Emerging Trends, and Projects.",
+      "skills_taught": [
+        "Business Analytics",
+        "Data Collection and Preprocessing",
+        "Exploratory Data Analysis",
+        "Statistical Analysis",
+        "Predictive Modeling",
+        "Machine Learning",
+        "Big Data Analytics",
+        "Text Mining and NLP",
+        "Data Visualization",
+        "Decision Support Systems",
+        "Supply Chain Analytics",
+        "Financial Analytics"
+      ],
+      "tools_used": [
+        "Excel",
+        "Tableau",
+        "Power BI",
+        "Hadoop",
+        "Spark",
+        "Python"
+      ],
+      "projects": [
+        "Major Project: End-to-end Business Analytics solution",
+        "Minor Projects across analytics domains"
+      ],
+      "curriculum": [
+        {
+          "module": "Module 1: Introduction to Business Analytics",
+          "topics": [
+            "Overview of Business Analytics",
+            "Role and Importance in Modern Business",
+            "Types of Analytics: Descriptive, Predictive, Prescriptive",
+            "Applications and Industry Examples"
+          ]
+        },
+        {
+          "module": "Module 2: Data Collection and Preprocessing",
+          "topics": [
+            "Data Sources and Collection Methods",
+            "Data Cleaning and Transformation",
+            "Handling Missing Data and Outliers",
+            "Data Integration and Aggregation"
+          ]
+        },
+        {
+          "module": "Module 3: Exploratory Data Analysis (EDA)",
+          "topics": [
+            "Understanding Data Distribution",
+            "Visualization techniques",
+            "Summary Statistics and Correlation Analysis",
+            "Tools for EDA: Excel, Tableau"
+          ]
+        },
+        {
+          "module": "Module 4: Statistical Analysis",
+          "topics": [
+            "Probability and Probability Distributions",
+            "Hypothesis Testing and Confidence Intervals",
+            "Regression Analysis",
+            "Time Series Analysis"
+          ]
+        },
+        {
+          "module": "Module 5: Predictive Modeling",
+          "topics": [
+            "Linear and Logistic Regression",
+            "Decision Trees and Random Forests",
+            "Support Vector Machines",
+            "Model Evaluation and Validation",
+            "Ensemble Methods"
+          ]
+        },
+        {
+          "module": "Module 6: Machine Learning in Business Analytics",
+          "topics": [
+            "Supervised and Unsupervised Learning",
+            "Clustering and Classification Techniques",
+            "Neural Networks and Deep Learning"
+          ]
+        },
+        {
+          "module": "Module 7: Big Data Analytics",
+          "topics": [
+            "Introduction to Big Data and Hadoop",
+            "Spark and Distributed Computing",
+            "Big Data Analytics Tools and Platforms",
+            "Challenges and Solutions in Big Data"
+          ]
+        },
+        {
+          "module": "Module 8: Text and Sentiment Analysis",
+          "topics": [
+            "Text Mining and NLP",
+            "Sentiment Analysis Techniques",
+            "Applications in Customer Reviews and Social Media",
+            "Tools for Text Analysis"
+          ]
+        },
+        {
+          "module": "Module 9: Optimization and Simulation",
+          "topics": [
+            "Linear and Nonlinear Optimization",
+            "Simulation Models and Monte Carlo Simulation",
+            "Applications in Supply Chain, Logistics, Finance",
+            "Tools for Optimization and Simulation"
+          ]
+        },
+        {
+          "module": "Module 10: Data Visualization and Reporting",
+          "topics": [
+            "Principles of Effective Visualization",
+            "Interactive Dashboards and Reporting Tools",
+            "Data Storytelling and Communication",
+            "Tools: Tableau, Power BI"
+          ]
+        },
+        {
+          "module": "Module 11: Decision Making and DSS",
+          "topics": [
+            "Decision Analysis and Decision Trees",
+            "Decision Support Systems (DSS)",
+            "Expert Systems and Artificial Intelligence",
+            "Real-world Case Studies in Decision Making"
+          ]
+        },
+        {
+          "module": "Module 12: Analytics in Specific Business Functions",
+          "topics": [
+            "Marketing Analytics",
+            "Financial Analytics",
+            "Supply Chain Analytics",
+            "Human Resource Analytics"
+          ]
+        },
+        {
+          "module": "Module 13: Ethics, Privacy and Security in Analytics",
+          "topics": [
+            "Ethical Considerations in Data Analytics",
+            "Data Privacy Regulations and Compliance",
+            "Cybersecurity in Analytics",
+            "Case Studies on Ethical Dilemmas"
+          ]
+        },
+        {
+          "module": "Module 14: Emerging Trends and Technologies",
+          "topics": [
+            "Internet of Things (IoT) Analytics",
+            "Augmented and Virtual Reality in Analytics",
+            "Blockchain and Analytics",
+            "Future of Analytics and Industry 4.0"
+          ]
+        },
+        {
+          "module": "Module 15: Projects",
+          "topics": [
+            "Major Project: End-to-end Business Analytics",
+            "Minor Projects across analytics domains"
+          ]
+        }
+      ]
+    }
+  ]
+}

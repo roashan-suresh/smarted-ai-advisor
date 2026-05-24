@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartED — AI Advisor</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --purple: #5B35E8;
+      --purple-dark: #4726C7;
+      --purple-light: #EDE9FD;
+      --white: #FFFFFF;
+      --grey-bg: #F5F5F8;
+      --grey-border: #E4E4EA;
+      --text: #1A1A2E;
+      --text-muted: #6B6B80;
+      --radius: 14px;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--grey-bg);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ── NAVBAR ── */
+    nav {
+      background: var(--white);
+      border-bottom: 1px solid var(--grey-border);
+      padding: 0 32px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+    .logo-icon {
+      width: 36px;
+      height: 36px;
+      background: var(--purple);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 700;
+      font-size: 16px;
+    }
+
+    .logo-text {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .nav-badge {
+      background: var(--purple-light);
+      color: var(--purple);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 20px;
+    }
+
+    /* ── MAIN LAYOUT ── */
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 32px 16px;
+    }
+
+    /* ── SCREENS ── */
+    .screen { display: none; width: 100%; max-width: 480px; }
+    .screen.active { display: block; }
+
+    /* ── FORM CARD ── */
+    .card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 36px 32px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+    }
+
+    .card h2 {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .card p {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+
+    .form-group { margin-bottom: 16px; }
+
+    .form-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 12px 16px;
+      border: 1.5px solid var(--grey-border);
+      border-radius: 10px;
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      color: var(--text);
+      background: var(--grey-bg);
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .form-group input:focus { border-color: var(--purple); background: white; }
+    .form-group input::placeholder { color: var(--text-muted); }
+
+    .btn-primary {
+      width: 100%;
+      padding: 14px;
+      background: var(--purple);
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.1s;
+      margin-top: 8px;
+    }
+
+    .btn-primary:hover { background: var(--purple-dark); }
+    .btn-primary:active { transform: scale(0.98); }
+    .btn-primary:disabled { opacity: 0.6; cursor: not-allowed; }
+
+    /* ── CHAT SCREEN ── */
+    #chat-screen {
+      max-width: 640px;
+      width: 100%;
+      display: none;
+      flex-direction: column;
+      height: calc(100vh - 60px);
+      max-height: 760px;
+    }
+
+    #chat-screen.active { display: flex; }
+
+    .chat-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      box-shadow: 0 4px 24px rgba(0,0,0,0.07);
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    /* chat header */
+    .chat-header {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--grey-border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .chat-header-left { display: flex; align-items: center; gap: 12px; }
+
+    .maya-avatar {
+      width: 40px;
+      height: 40px;
+      background: var(--purple);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 700;
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+
+    .chat-header-info h3 {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+    }
+
+    .online-dot {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12px;
+      color: #22C55E;
+      font-weight: 500;
+    }
+
+    .online-dot::before {
+      content: '';
+      width: 7px;
+      height: 7px;
+      background: #22C55E;
+      border-radius: 50%;
+    }
+
+    .btn-end {
+      padding: 7px 16px;
+      background: transparent;
+      border: 1.5px solid var(--grey-border);
+      border-radius: 8px;
+      font-family: 'Inter', sans-serif;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .btn-end:hover { border-color: #EF4444; color: #EF4444; }
+
+    /* messages */
+    .messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      scroll-behavior: smooth;
+    }
+
+    .messages::-webkit-scrollbar { width: 4px; }
+    .messages::-webkit-scrollbar-track { background: transparent; }
+    .messages::-webkit-scrollbar-thumb { background: var(--grey-border); border-radius: 4px; }
+
+    .msg {
+      display: flex;
+      align-items: flex-end;
+      gap: 8px;
+      max-width: 85%;
+      animation: fadeUp 0.2s ease;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(6px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .msg.user { align-self: flex-end; flex-direction: row-reverse; }
+    .msg.bot  { align-self: flex-start; }
+
+    .msg-avatar {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--purple);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 12px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    .msg.user .msg-avatar { background: var(--grey-border); color: var(--text-muted); }
+
+    .bubble {
+      padding: 11px 15px;
+      border-radius: 16px;
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--text);
+    }
+
+    .msg.bot  .bubble { background: var(--grey-bg); border-bottom-left-radius: 4px; }
+    .msg.user .bubble { background: var(--purple); color: white; border-bottom-right-radius: 4px; }
+
+    /* typing indicator */
+    .typing-indicator {
+      display: none;
+      align-self: flex-start;
+      align-items: flex-end;
+      gap: 8px;
+    }
+
+    .typing-indicator.visible { display: flex; }
+
+    .typing-dots {
+      background: var(--grey-bg);
+      border-radius: 16px;
+      border-bottom-left-radius: 4px;
+      padding: 12px 16px;
+      display: flex;
+      gap: 4px;
+      align-items: center;
+    }
+
+    .typing-dots span {
+      width: 7px;
+      height: 7px;
+      background: var(--text-muted);
+      border-radius: 50%;
+      animation: bounce 1.2s infinite;
+    }
+
+    .typing-dots span:nth-child(2) { animation-delay: 0.2s; }
+    .typing-dots span:nth-child(3) { animation-delay: 0.4s; }
+
+    @keyframes bounce {
+      0%, 60%, 100% { transform: translateY(0); }
+      30% { transform: translateY(-5px); }
+    }
+
+    /* input area */
+    .chat-input-area {
+      padding: 16px 20px;
+      border-top: 1px solid var(--grey-border);
+      display: flex;
+      gap: 10px;
+      align-items: flex-end;
+    }
+
+    #msg-input {
+      flex: 1;
+      padding: 11px 16px;
+      border: 1.5px solid var(--grey-border);
+      border-radius: 10px;
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      color: var(--text);
+      outline: none;
+      resize: none;
+      max-height: 100px;
+      line-height: 1.4;
+      transition: border-color 0.2s;
+    }
+
+    #msg-input:focus { border-color: var(--purple); }
+    #msg-input::placeholder { color: var(--text-muted); }
+
+    .btn-send {
+      width: 42px;
+      height: 42px;
+      background: var(--purple);
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: background 0.2s, transform 0.1s;
+    }
+
+    .btn-send:hover { background: var(--purple-dark); }
+    .btn-send:active { transform: scale(0.95); }
+    .btn-send:disabled { opacity: 0.5; cursor: not-allowed; }
+
+    .btn-send svg { width: 18px; height: 18px; fill: white; }
+
+    /* ── RATING MODAL ── */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.35);
+      backdrop-filter: blur(3px);
+      z-index: 200;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-overlay.visible { display: flex; }
+
+    .modal {
+      background: white;
+      border-radius: var(--radius);
+      padding: 32px;
+      width: 90%;
+      max-width: 380px;
+      text-align: center;
+      animation: fadeUp 0.2s ease;
+    }
+
+    .modal h3 { font-size: 18px; font-weight: 700; color: var(--text); margin-bottom: 6px; }
+    .modal p  { font-size: 14px; color: var(--text-muted); margin-bottom: 24px; }
+
+    .stars {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .star {
+      font-size: 36px;
+      cursor: pointer;
+      color: #D1D1E0;
+      transition: color 0.15s, transform 0.1s;
+      line-height: 1;
+    }
+
+    .star:hover, .star.selected { color: #F59E0B; }
+    .star:hover { transform: scale(1.15); }
+
+    #rating-comment {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1.5px solid var(--grey-border);
+      border-radius: 10px;
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      resize: none;
+      height: 80px;
+      margin-bottom: 16px;
+      outline: none;
+      color: var(--text);
+    }
+
+    #rating-comment:focus { border-color: var(--purple); }
+
+    .modal-buttons { display: flex; gap: 10px; }
+
+    .btn-skip {
+      flex: 1;
+      padding: 12px;
+      background: transparent;
+      border: 1.5px solid var(--grey-border);
+      border-radius: 10px;
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+
+    .btn-submit-rating {
+      flex: 2;
+      padding: 12px;
+      background: var(--purple);
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .btn-submit-rating:hover { background: var(--purple-dark); }
+
+    /* ── THANK YOU SCREEN ── */
+    .thankyou-card {
+      text-align: center;
+      padding: 48px 32px;
+    }
+
+    .thankyou-icon {
+      width: 64px;
+      height: 64px;
+      background: var(--purple-light);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      font-size: 28px;
+    }
+
+    .thankyou-card h2 { font-size: 22px; font-weight: 700; color: var(--text); margin-bottom: 8px; }
+    .thankyou-card p  { font-size: 14px; color: var(--text-muted); margin-bottom: 24px; }
+
+    /* ── ERROR TOAST ── */
+    #toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: #EF4444;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      transition: transform 0.3s;
+      z-index: 999;
+    }
+
+    #toast.show { transform: translateX(-50%) translateY(0); }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a class="logo" href="#">
+    <div class="logo-icon">S</div>
+    <span class="logo-text">smarted</span>
+  </a>
+  <span class="nav-badge">AI Advisor — Beta</span>
+</nav>
+
+<!-- MAIN -->
+<main>
+
+  <!-- SCREEN 1: CONTACT FORM -->
+  <div id="form-screen" class="screen active">
+    <div class="card">
+      <h2>Chat with Maya 👋</h2>
+      <p>SmartED's AI education advisor. Tell us about yourself to get started.</p>
+
+      <div class="form-group">
+        <label>Your Name</label>
+        <input type="text" id="input-name" placeholder="e.g. Riya Sharma" autocomplete="name" />
+      </div>
+
+      <div class="form-group">
+        <label>Phone Number</label>
+        <input type="tel" id="input-phone" placeholder="+91 98765 43210" autocomplete="tel" />
+      </div>
+
+      <button class="btn-primary" id="btn-start" onclick="startChat()">
+        Start Chatting with Maya →
+      </button>
+    </div>
+  </div>
+
+  <!-- SCREEN 2: CHAT -->
+  <div id="chat-screen" class="screen">
+    <div class="chat-card">
+
+      <div class="chat-header">
+        <div class="chat-header-left">
+          <div class="maya-avatar">M</div>
+          <div class="chat-header-info">
+            <h3>Maya</h3>
+            <div class="online-dot">Online</div>
+          </div>
+        </div>
+        <button class="btn-end" onclick="endChat()">End Chat</button>
+      </div>
+
+      <div class="messages" id="messages">
+        <div class="typing-indicator" id="typing">
+          <div class="msg-avatar">M</div>
+          <div class="typing-dots">
+            <span></span><span></span><span></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="chat-input-area">
+        <textarea id="msg-input" rows="1" placeholder="Type your message..." onkeydown="handleKey(event)" oninput="autoResize(this)"></textarea>
+        <button class="btn-send" id="btn-send" onclick="sendMessage()">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+          </svg>
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- SCREEN 3: THANK YOU -->
+  <div id="thanks-screen" class="screen">
+    <div class="card thankyou-card">
+      <div class="thankyou-icon">🎉</div>
+      <h2>Thanks for chatting!</h2>
+      <p>Our team will reach out to you shortly. Meanwhile, explore our courses at <strong>smarted.pro</strong></p>
+      <button class="btn-primary" onclick="resetChat()">Start a New Chat</button>
+    </div>
+  </div>
+
+</main>
+
+<!-- RATING MODAL -->
+<div class="modal-overlay" id="rating-modal">
+  <div class="modal">
+    <h3>How was your experience?</h3>
+    <p>Your feedback helps us improve Maya for all students.</p>
+
+    <div class="stars" id="stars">
+      <span class="star" onclick="selectStar(1)">★</span>
+      <span class="star" onclick="selectStar(2)">★</span>
+      <span class="star" onclick="selectStar(3)">★</span>
+      <span class="star" onclick="selectStar(4)">★</span>
+      <span class="star" onclick="selectStar(5)">★</span>
+    </div>
+
+    <textarea id="rating-comment" placeholder="Any comments? (optional)"></textarea>
+
+    <div class="modal-buttons">
+      <button class="btn-skip" onclick="skipRating()">Skip</button>
+      <button class="btn-submit-rating" onclick="submitRating()">Submit Feedback</button>
+    </div>
+  </div>
+</div>
+
+<!-- ERROR TOAST -->
+<div id="toast"></div>
+
+<script>
+  const API = 'http://localhost:8000/api/v1';
+
+  let sessionId = null;
+  let userName = '';
+  let userPhone = '';
+  let selectedRating = 0;
+  let isSending = false;
+
+  // ── Helpers ──────────────────────────────────────────────────────────────
+
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    t.textContent = msg;
+    t.classList.add('show');
+    setTimeout(() => t.classList.remove('show'), 3500);
+  }
+
+  function showScreen(id) {
+    document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+  }
+
+  function scrollToBottom() {
+    const m = document.getElementById('messages');
+    m.scrollTop = m.scrollHeight;
+  }
+
+  function autoResize(el) {
+    el.style.height = 'auto';
+    el.style.height = Math.min(el.scrollHeight, 100) + 'px';
+  }
+
+  function handleKey(e) {
+    if (e.key === 'Enter' && !e.shiftKey) {
+      e.preventDefault();
+      sendMessage();
+    }
+  }
+
+  function addMessage(role, text) {
+    const messages = document.getElementById('messages');
+    const typing = document.getElementById('typing');
+
+    const msg = document.createElement('div');
+    msg.className = `msg ${role === 'user' ? 'user' : 'bot'}`;
+
+    const initials = role === 'user' ? userName.charAt(0).toUpperCase() || 'U' : 'M';
+    msg.innerHTML = `
+      <div class="msg-avatar">${initials}</div>
+      <div class="bubble">${text.replace(/\n/g, '<br/>')}</div>
+    `;
+
+    messages.insertBefore(msg, typing);
+    scrollToBottom();
+  }
+
+  function setTyping(visible) {
+    const t = document.getElementById('typing');
+    t.classList.toggle('visible', visible);
+    scrollToBottom();
+  }
+
+  // ── Start chat ────────────────────────────────────────────────────────────
+
+  async function startChat() {
+    userName  = document.getElementById('input-name').value.trim();
+    userPhone = document.getElementById('input-phone').value.trim();
+
+    if (!userName) { showToast('Please enter your name.'); return; }
+    if (!userPhone) { showToast('Please enter your phone number.'); return; }
+
+    const btn = document.getElementById('btn-start');
+    btn.disabled = true;
+    btn.textContent = 'Connecting...';
+
+    try {
+      const res = await fetch(`${API}/chat/start`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({}),
+      });
+
+      if (!res.ok) throw new Error('Server error');
+      const data = await res.json();
+      sessionId = data.session_id;
+
+      showScreen('chat-screen');
+      addMessage('bot', data.message);
+    } catch (e) {
+      showToast('Could not connect. Is the server running?');
+      btn.disabled = false;
+      btn.textContent = 'Start Chatting with Maya →';
+    }
+  }
+
+  // ── Send message ─────────────────────────────────────────────────────────
+
+  async function sendMessage() {
+    if (isSending) return;
+    const input = document.getElementById('msg-input');
+    const text = input.value.trim();
+    if (!text || !sessionId) return;
+
+    isSending = true;
+    input.value = '';
+    input.style.height = 'auto';
+    document.getElementById('btn-send').disabled = true;
+
+    addMessage('user', text);
+    setTyping(true);
+
+    try {
+      const res = await fetch(`${API}/chat/message`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ session_id: sessionId, message: text }),
+      });
+
+      if (!res.ok) {
+        const err = await res.json().catch(() => ({}));
+        throw new Error(err.detail || 'Server error');
+      }
+
+      const data = await res.json();
+      setTyping(false);
+      addMessage('bot', data.message);
+    } catch (e) {
+      setTyping(false);
+      addMessage('bot', e.message || 'Something went wrong. Please try again.');
+    } finally {
+      isSending = false;
+      document.getElementById('btn-send').disabled = false;
+      document.getElementById('msg-input').focus();
+    }
+  }
+
+  // ── End chat → show rating modal ─────────────────────────────────────────
+
+  function endChat() {
+    document.getElementById('rating-modal').classList.add('visible');
+  }
+
+  // ── Star rating ───────────────────────────────────────────────────────────
+
+  function selectStar(n) {
+    selectedRating = n;
+    document.querySelectorAll('.star').forEach((s, i) => {
+      s.classList.toggle('selected', i < n);
+    });
+  }
+
+  async function submitRating() {
+    if (!selectedRating) { showToast('Please select a rating.'); return; }
+    const comment = document.getElementById('rating-comment').value.trim();
+
+    try {
+      await fetch(`${API}/feedback`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ session_id: sessionId, rating: selectedRating, comment }),
+      });
+    } catch (_) { /* silently ignore network errors on feedback */ }
+
+    closeRatingModal();
+    showScreen('thanks-screen');
+  }
+
+  function skipRating() {
+    closeRatingModal();
+    showScreen('thanks-screen');
+  }
+
+  function closeRatingModal() {
+    document.getElementById('rating-modal').classList.remove('visible');
+  }
+
+  // ── Reset ─────────────────────────────────────────────────────────────────
+
+  function resetChat() {
+    sessionId = null;
+    selectedRating = 0;
+    document.getElementById('messages').innerHTML = `
+      <div class="typing-indicator" id="typing">
+        <div class="msg-avatar">M</div>
+        <div class="typing-dots"><span></span><span></span><span></span></div>
+      </div>`;
+    document.getElementById('input-name').value = '';
+    document.getElementById('input-phone').value = '';
+    document.getElementById('rating-comment').value = '';
+    document.querySelectorAll('.star').forEach(s => s.classList.remove('selected'));
+    document.getElementById('btn-start').disabled = false;
+    document.getElementById('btn-start').textContent = 'Start Chatting with Maya →';
+    showScreen('form-screen');
+  }
+</script>
+</body>
+</html>
