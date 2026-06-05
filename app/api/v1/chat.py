@@ -10,7 +10,7 @@ from app.schemas.chat import (
     ChatMessageResponse,
 )
 from app.services.chat_service import start_session, handle_message
-from app.services.retrieval_service import session_exists
+from app.services.retrieval_service import session_exists, resolve_session
 from app.core.rate_limit import is_rate_limited
 
 router = APIRouter(prefix="/chat", tags=["chat"])
@@ -27,7 +27,7 @@ def chat_start(
     conn: Connection = Depends(get_connection),
 ):
     if not settings.maya_enabled:
-        return ChatStartResponse(session_id=0, message=_MAYA_DISABLED_RESPONSE)
+        return ChatStartResponse(session_id="disabled", message=_MAYA_DISABLED_RESPONSE)
     session_id, message = start_session(conn, user_id=body.user_id)
     return ChatStartResponse(session_id=session_id, message=message)
 
@@ -49,12 +49,13 @@ def chat_message(
             status_code=429,
             detail="Too many messages. Please slow down and try again in a minute.",
         )
-    if not session_exists(conn, body.session_id):
+    internal_id = resolve_session(conn, body.session_id)
+    if internal_id is None:
         raise HTTPException(
             status_code=404,
             detail="Session not found. Please refresh and start a new chat.",
         )
-    response, intent = handle_message(conn, body.session_id, body.message)
+    response, intent = handle_message(conn, internal_id, body.message)
     return ChatMessageResponse(
         session_id=body.session_id,
         message=response,

@@ -136,8 +136,19 @@ def search_policy_chunks(
         return results
 
 
+def resolve_session(conn: Connection, public_id: str) -> int | None:
+    """Resolve a public UUID to the internal integer session ID. Returns None if not found."""
+    with conn.cursor() as cur:
+        cur.execute(
+            "SELECT id FROM chat_sessions WHERE public_id = %s",
+            (public_id,),
+        )
+        row = cur.fetchone()
+        return row["id"] if row else None
+
+
 def session_exists(conn: Connection, session_id: int) -> bool:
-    """Return True if the session ID exists in the database."""
+    """Return True if the internal session ID exists in the database."""
     with conn.cursor() as cur:
         cur.execute(
             "SELECT 1 FROM chat_sessions WHERE id = %s",

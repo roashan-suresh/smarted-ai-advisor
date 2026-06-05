@@ -8,6 +8,7 @@ from psycopg import Connection
 from app.db.session import get_connection
 from app.config import settings
 from app.schemas.feedback import FeedbackRequest, FeedbackResponse
+from app.services.retrieval_service import resolve_session
 from app.core.logging import logger
 
 router = APIRouter(tags=["feedback"])
@@ -22,13 +23,14 @@ def submit_feedback(
     Submit a rating for a completed chat session.
     Called by the frontend after the user closes the chat.
     """
-    # Verify session exists and no feedback submitted yet
-    with conn.cursor() as cur:
-        cur.execute("SELECT 1 FROM chat_sessions WHERE id = %s", (body.session_id,))
-        if not cur.fetchone():
-            raise HTTPException(status_code=404, detail="Session not found.")
+    # Resolve UUID public_id to internal session ID
+    internal_id = resolve_session(conn, body.session_id)
+    if internal_id is None:
+        raise HTTPException(status_code=404, detail="Session not found.")
 
-        cur.execute("SELECT 1 FROM feedback WHERE session_id = %s", (body.session_id,))
+    # Verify no feedback submitted yet
+    with conn.cursor() as cur:
+        cur.execute("SELECT 1 FROM feedback WHERE session_id = %s", (internal_id,))
         if cur.fetchone():
             raise HTTPException(status_code=409, detail="Feedback already submitted for this session.")
 
@@ -38,7 +40,7 @@ def submit_feedback(
             VALUES (%s, %s, %s)
             RETURNING id
             """,
-            (body.session_id, body.rating, body.comment),
+            (internal_id, body.rating, body.comment),
         )
         feedback_id = cur.fetchone()["id"]
     conn.commit()

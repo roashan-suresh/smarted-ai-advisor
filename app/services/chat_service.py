@@ -173,19 +173,21 @@ def _save_message(conn: Connection, session_id: int, role: str, message: str) ->
     conn.commit()
 
 
-def start_session(conn: Connection, user_id: int | None = None) -> tuple[int, str]:
-    """Create a new chat session and return (session_id, opening_message)."""
+def start_session(conn: Connection, user_id: int | None = None) -> tuple[str, str]:
+    """Create a new chat session and return (public_id, opening_message)."""
     with conn.cursor() as cur:
         if user_id:
             cur.execute(
-                "INSERT INTO chat_sessions (user_id) VALUES (%s) RETURNING id",
+                "INSERT INTO chat_sessions (user_id) VALUES (%s) RETURNING id, public_id",
                 (user_id,),
             )
         else:
             cur.execute(
-                "INSERT INTO chat_sessions (user_id) VALUES (NULL) RETURNING id"
+                "INSERT INTO chat_sessions (user_id) VALUES (NULL) RETURNING id, public_id"
             )
-        session_id = cur.fetchone()["id"]
+        row = cur.fetchone()
+        internal_id = row["id"]
+        public_id = str(row["public_id"])
     conn.commit()
 
     opening = (
@@ -194,8 +196,8 @@ def start_session(conn: Connection, user_id: int | None = None) -> tuple[int, st
         "pricing, or policies. What are you looking for today?"
     )
 
-    _save_message(conn, session_id, "assistant", opening)
-    return session_id, opening
+    _save_message(conn, internal_id, "assistant", opening)
+    return public_id, opening
 
 
 def handle_message(conn: Connection, session_id: int, user_message: str) -> tuple[str, str]:
