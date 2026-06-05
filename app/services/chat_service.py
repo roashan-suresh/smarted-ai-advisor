@@ -4,10 +4,95 @@
 from psycopg import Connection
 
 from app.services.intent_service import Intent, classify
-from app.services.retrieval_service import search_policy_chunks, get_chat_history
+from app.services.retrieval_service import (
+    search_policy_chunks,
+    get_chat_history,
+    get_course_detail,
+    get_all_courses,
+)
 from app.services.llm_service import chat_completion
 from app.services.web_search_service import search_competitor_comparison
 from app.core.logging import logger
+
+# Course name → slug mapping for intent-based retrieval
+_COURSE_SLUG_MAP: dict[str, str] = {
+    "full stack web development": "full-stack-web-development",
+    "full stack": "full-stack-web-development",
+    "web development": "full-stack-web-development",
+    "game development": "game-development",
+    "game dev": "game-development",
+    "iot": "iot",
+    "internet of things": "iot",
+    "digital marketing": "digital-marketing",
+    "artificial intelligence": "artificial-intelligence",
+    "ai": "artificial-intelligence",
+    "autocad": "autocad",
+    "bioinformatics": "bioinformatics",
+    "cloud computing": "cloud-computing",
+    "cloud": "cloud-computing",
+    "cyber security": "cyber-security",
+    "cybersecurity": "cyber-security",
+    "data science": "data-science",
+    "embedded systems": "embedded-systems",
+    "embedded": "embedded-systems",
+    "finance": "finance",
+    "genetics": "genetics",
+    "genetic engineering": "genetics",
+    "human resources": "human-resources",
+    "hr": "human-resources",
+    "machine learning": "machine-learning",
+    "ml": "machine-learning",
+    "nanotechnology": "nanotechnology",
+    "nano technology": "nanotechnology",
+    "stock market": "stock-market-trading",
+    "stock market trading": "stock-market-trading",
+    "stock trading": "stock-market-trading",
+    "vlsi": "vlsi-design",
+    "vlsi design": "vlsi-design",
+    "business analytics": "business-analytics",
+}
+
+
+def _find_course_slug(message: str) -> str | None:
+    """Return the course slug if a known course name is found in the message."""
+    text = message.lower()
+    # Sort by length descending so longer matches win (e.g. "machine learning" before "ml")
+    for phrase, slug in sorted(_COURSE_SLUG_MAP.items(), key=lambda x: -len(x[0])):
+        if phrase in text:
+            return slug
+    return None
+
+
+def _format_course_detail(course: dict) -> str:
+    """Format full course detail into a concise context string for the LLM."""
+    lines = [
+        f"Course: {course.get('title', '')}",
+        f"Category: {course.get('category', '')}",
+        f"Duration: {course.get('duration_months', '')} months",
+        f"Difficulty: {course.get('difficulty', '')}",
+        f"Target students: {course.get('target_students', '')}",
+    ]
+    if course.get("tools"):
+        lines.append(f"Tools & Technologies: {', '.join(course['tools'][:12])}")
+    if course.get("skills"):
+        lines.append(f"Skills gained: {', '.join(course['skills'][:10])}")
+    if course.get("projects"):
+        lines.append(f"Projects: {', '.join(course['projects'][:3])}")
+    if course.get("curriculum"):
+        modules = [m.get("module_title", "") for m in course["curriculum"][:8]]
+        lines.append(f"Curriculum modules: {', '.join(modules)}")
+    return "\n".join(lines)
+
+
+def _format_all_courses(courses: list[dict]) -> str:
+    """Format the course list into a concise context string."""
+    lines = []
+    for c in courses:
+        lines.append(
+            f"- {c.get('title', '')} ({c.get('category', '')}, "
+            f"{c.get('duration_months', '')} months)"
+        )
+    return "\n".join(lines)
 
 MAYA_SYSTEM_PROMPT = """
 You are Maya, a friendly and knowledgeable education advisor for SmartED.
@@ -118,6 +203,20 @@ def handle_message(conn: Connection, session_id: int, user_message: str) -> tupl
     intent = classify(user_message)
     logger.info(f"Session {session_id} | Intent: {intent} | Message: {user_message[:60]}")
 
+    # Handle UNKNOWN intent immediately — no LLM call needed
+    if intent == Intent.UNKNOWN:
+        response = (
+            "I didn't quite catch that. I can help you with SmartED courses, "
+            "curriculum details, pricing, and policies. What would you like to know? "
+            "Or reach us directly at operations@smarted.pro or +91 7892227891 "
+            "(Tue–Sun, 11:30 AM – 8:30 PM)."
+        )
+        try:
+            _save_message(conn, session_id, "assistant", response)
+        except Exception as e:
+            logger.error(f"Failed to save UNKNOWN response: {e}")
+        return response, intent.value
+
     # Retrieve context based on intent
     context = ""
 
@@ -127,10 +226,38 @@ def handle_message(conn: Connection, session_id: int, user_message: str) -> tupl
             if web_context:
                 context = f"Web search results about competitor comparison:\n{web_context}"
             logger.info(f"Tavily search triggered for: {user_message[:60]}")
+
+        elif intent in (Intent.COURSE_QUESTION, Intent.COURSE_COMPARE):
+            # Try specific course first, fallback to full course list
+            slug = _find_course_slug(user_message)
+            if slug:
+                course_data = get_course_detail(conn, slug)
+                if course_data:
+                    context = f"Course details:\n{_format_course_detail(course_data)}"
+                    logger.info(f"Course detail retrieved for slug: {slug}")
+            if not context:
+                courses = get_all_courses(conn)
+                policy_chunks = search_policy_chunks(conn, user_message, limit=2)
+                parts = [f"Available SmartED courses:\n{_format_all_courses(courses)}"]
+                if policy_chunks:
+                    parts.append("\n".join(c["chunk_text"] for c in policy_chunks))
+                context = "\n\n".join(parts)
+                logger.info("Course list + policy context retrieved")
+
+        elif intent == Intent.RECOMMENDATION:
+            courses = get_all_courses(conn)
+            context = f"Available SmartED courses:\n{_format_all_courses(courses)}"
+            logger.info("Full course list retrieved for recommendation")
+
+        elif intent == Intent.GREETING:
+            context = ""  # No retrieval needed for greetings
+
         else:
+            # POLICY_QUESTION, BRAND_DEFENSE
             chunks = search_policy_chunks(conn, user_message, limit=4)
             if chunks:
                 context = "\n\n".join(c["chunk_text"] for c in chunks)
+
     except Exception as e:
         logger.error(f"Context retrieval failed: {e}")
         # Continue without context — LLM will use system prompt only
