@@ -22,11 +22,15 @@ def submit_feedback(
     Submit a rating for a completed chat session.
     Called by the frontend after the user closes the chat.
     """
-    # Verify session exists
+    # Verify session exists and no feedback submitted yet
     with conn.cursor() as cur:
         cur.execute("SELECT 1 FROM chat_sessions WHERE id = %s", (body.session_id,))
         if not cur.fetchone():
             raise HTTPException(status_code=404, detail="Session not found.")
+
+        cur.execute("SELECT 1 FROM feedback WHERE session_id = %s", (body.session_id,))
+        if cur.fetchone():
+            raise HTTPException(status_code=409, detail="Feedback already submitted for this session.")
 
         cur.execute(
             """

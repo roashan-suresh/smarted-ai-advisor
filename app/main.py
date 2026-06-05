@@ -24,18 +24,20 @@ async def lifespan(app: FastAPI):
     logger.info("DB connection pool closed.")
 
 
+_is_dev = settings.app_env != "production"
+
 app = FastAPI(
     title="SmartED AI Advisor API",
     version="1.0.0",
-    docs_url="/docs",
-    redoc_url="/redoc",
+    docs_url="/docs" if _is_dev else None,
+    redoc_url="/redoc" if _is_dev else None,
     lifespan=lifespan,
 )
 
 app.add_middleware(
     CORSMiddleware,
     allow_origins=settings.origins_list,
-    allow_credentials=True,
+    allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
 )

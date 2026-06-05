@@ -10,7 +10,7 @@ import time
 from collections import defaultdict
 from threading import Lock
 
-LIMIT = 20   # max messages per IP
+LIMIT = 5    # max messages per IP per worker (4 workers × 5 = 20 effective per minute)
 WINDOW = 60  # per 60 seconds
 
 _store: dict[str, list[float]] = defaultdict(list)

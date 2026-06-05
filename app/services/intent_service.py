@@ -78,4 +78,13 @@ def classify(message: str) -> Intent:
     if words & _RECOMMENDATION_KEYWORDS:
         return Intent.RECOMMENDATION
 
-    return Intent.COURSE_QUESTION
+    # Check if message contains any course-related words before defaulting
+    _COURSE_KEYWORDS = {
+        "course", "learn", "study", "teach", "class", "training",
+        "curriculum", "syllabus", "program", "certificate", "internship",
+        "placement", "job", "career", "skill", "enroll", "join",
+    }
+    if words & _COURSE_KEYWORDS:
+        return Intent.COURSE_QUESTION
+
+    return Intent.UNKNOWN

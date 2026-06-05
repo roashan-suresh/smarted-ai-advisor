@@ -7,8 +7,6 @@ from tavily import TavilyClient
 from app.config import settings
 from app.core.logging import logger
 
-client = TavilyClient(api_key=settings.tavily_api_key)
-
 # Competitors we are aware of — search is restricted to these domains/topics
 COMPETITOR_KEYWORDS = {
     "coursera", "udemy", "upgrad", "simplilearn", "edureka",
@@ -25,7 +23,12 @@ def search_competitor_comparison(query: str) -> str:
     Returns a formatted context string for the LLM.
     Restricted to education/edtech domain only.
     """
+    if not settings.tavily_api_key:
+        logger.warning("Tavily API key not configured — skipping web search.")
+        return ""
+
     try:
+        client = TavilyClient(api_key=settings.tavily_api_key)
         search_query = f"edtech course comparison India {query}"
 
         results = client.search(
