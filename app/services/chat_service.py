@@ -211,6 +211,13 @@ def handle_message(conn: Connection, session_id: int, user_message: str) -> tupl
     intent = classify(user_message)
     logger.info(f"Session {session_id} | Intent: {intent} | Message: {user_message[:60]}")
 
+    # Fetch chat history early so it's available for context checks
+    try:
+        history = get_chat_history(conn, session_id, limit=8)
+    except Exception as e:
+        logger.error(f"Failed to load chat history: {e}")
+        history = []
+
     # If UNKNOWN but last assistant message was part of recommendation flow,
     # treat as RECOMMENDATION continuation so Maya doesn't drop the conversation
     if intent == Intent.UNKNOWN and history:
@@ -287,13 +294,7 @@ def handle_message(conn: Connection, session_id: int, user_message: str) -> tupl
         logger.error(f"Context retrieval failed: {e}")
         # Continue without context — LLM will use system prompt only
 
-    # Build message history for LLM
-    try:
-        history = get_chat_history(conn, session_id, limit=8)
-    except Exception as e:
-        logger.error(f"Failed to load chat history: {e}")
-        history = []
-
+    # Build message history for LLM (already fetched above)
     messages = [{"role": "system", "content": MAYA_SYSTEM_PROMPT}]
 
     if context:
