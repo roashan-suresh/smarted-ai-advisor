@@ -35,9 +35,13 @@ _COURSE_COMPARE_KEYWORDS = {
 }
 
 _RECOMMENDATION_KEYWORDS = {
-    "suggest", "recommend", "which course", "what should i",
-    "best course", "help me choose", "suitable", "good for me",
-    "i want to learn", "i am interested in",
+    "suggest", "recommend", "suitable",
+    "which course", "what should i",
+    "best course", "help me choose",
+    "good for me", "i want to learn",
+    "i am interested in",
+    # Single-word fallbacks so partial messages still match
+    "interested", "passionate", "curious", "explore",
 }
 
 _COMPETITOR_KEYWORDS = {
@@ -55,6 +59,13 @@ _GREETING_KEYWORDS = {
 }
 
 
+def _matches(text: str, words: set, keywords: set) -> bool:
+    """Check both single-word and multi-word phrase matches."""
+    if words & keywords:
+        return True
+    return any(kw in text for kw in keywords if " " in kw)
+
+
 def classify(message: str) -> Intent:
     import re
     text = message.lower().strip()
@@ -63,19 +74,19 @@ def classify(message: str) -> Intent:
     if words & _GREETING_KEYWORDS and len(words) <= 4:
         return Intent.GREETING
 
-    if words & _COMPETITOR_KEYWORDS:
+    if _matches(text, words, _COMPETITOR_KEYWORDS):
         return Intent.COMPETITOR_COMPARISON
 
-    if words & _BRAND_DEFENSE_KEYWORDS:
+    if _matches(text, words, _BRAND_DEFENSE_KEYWORDS):
         return Intent.BRAND_DEFENSE
 
-    if words & _POLICY_KEYWORDS:
+    if _matches(text, words, _POLICY_KEYWORDS):
         return Intent.POLICY_QUESTION
 
-    if words & _COURSE_COMPARE_KEYWORDS:
+    if _matches(text, words, _COURSE_COMPARE_KEYWORDS):
         return Intent.COURSE_COMPARE
 
-    if words & _RECOMMENDATION_KEYWORDS:
+    if _matches(text, words, _RECOMMENDATION_KEYWORDS):
         return Intent.RECOMMENDATION
 
     # Check if message contains any course-related words before defaulting

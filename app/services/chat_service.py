@@ -211,6 +211,23 @@ def handle_message(conn: Connection, session_id: int, user_message: str) -> tupl
     intent = classify(user_message)
     logger.info(f"Session {session_id} | Intent: {intent} | Message: {user_message[:60]}")
 
+    # If UNKNOWN but last assistant message was part of recommendation flow,
+    # treat as RECOMMENDATION continuation so Maya doesn't drop the conversation
+    if intent == Intent.UNKNOWN and history:
+        last_assistant = next(
+            (m["message"] for m in reversed(history) if m["role"] == "assistant"),
+            ""
+        )
+        recommendation_signals = [
+            "what topics", "what fields", "technologies excite",
+            "what are you", "good at", "confident in",
+            "struggle with", "weaknesses", "preferred mode",
+            "recorded", "live mentor", "suggest", "recommend",
+            "interests", "strengths",
+        ]
+        if any(signal in last_assistant.lower() for signal in recommendation_signals):
+            intent = Intent.RECOMMENDATION
+
     # Handle UNKNOWN intent immediately — no LLM call needed
     if intent == Intent.UNKNOWN:
         response = (
