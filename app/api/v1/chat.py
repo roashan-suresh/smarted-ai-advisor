@@ -2,6 +2,7 @@ from fastapi import APIRouter, Depends, HTTPException, Request
 from psycopg import Connection
 
 from app.db.session import get_connection
+from app.config import settings
 from app.schemas.chat import (
     ChatStartRequest,
     ChatStartResponse,
@@ -14,12 +15,19 @@ from app.core.rate_limit import is_rate_limited
 
 router = APIRouter(prefix="/chat", tags=["chat"])
 
+_MAYA_DISABLED_RESPONSE = (
+    "Maya is temporarily unavailable. Please contact us at "
+    "operations@smarted.pro or call +91 7892227891 (Tue–Sun, 11:30 AM – 8:30 PM)."
+)
+
 
 @router.post("/start", response_model=ChatStartResponse)
 def chat_start(
     body: ChatStartRequest,
     conn: Connection = Depends(get_connection),
 ):
+    if not settings.maya_enabled:
+        return ChatStartResponse(session_id=0, message=_MAYA_DISABLED_RESPONSE)
     session_id, message = start_session(conn, user_id=body.user_id)
     return ChatStartResponse(session_id=session_id, message=message)
 

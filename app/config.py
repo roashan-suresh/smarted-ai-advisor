@@ -25,6 +25,9 @@ class Settings(BaseSettings):
     # Admin
     admin_secret_key: str = "change-me-in-production"
 
+    # Feature flags
+    maya_enabled: bool = True
+
     # CORS
     allowed_origins: str = "http://localhost:3000"
 
